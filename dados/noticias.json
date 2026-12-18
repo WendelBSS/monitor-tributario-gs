@@ -1,12 +1,501 @@
 {
-  "ultima_consulta_utc": "2026-12-18T18:36:53+00:00",
+  "ultima_consulta_utc": "2026-12-18T19:07:29+00:00",
   "fontes_ok": [
-    "Receita Federal"
+    "Receita Federal",
+    "Portal NF-e"
   ],
-  "falhas": [
-    "Portal NF-e: HTTPSConnectionPool(host='www.nfe.fazenda.gov.br', port=443): Max retries exceeded with url: /portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY= (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
-  ],
+  "falhas": [],
   "noticias": [
+    {
+      "id": "82afe91377791df95e39",
+      "titulo": "Nota Técnica 2025.002 v.1.61 - Publicada em 09/12/2026",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "0c2a264ecdc164fe0b5f",
+      "titulo": "Nota Técnica 2026.010 v.1.10 - Publicada em 07/12/2026",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "4ab9651df170194ee48e",
+      "titulo": "Nota Técnica 2026.011 v.1.00 - Publicada em 07/12/2026",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "8900a1476b72575e5491",
+      "titulo": "Nota Técnica 2026.008 v1.02 - Publicada em 02/12/2026",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "c651a93f70b8dea2c403",
+      "titulo": "Nota Técnica 2026.006 v1.02 - Publicada em 02/12/2026",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "67ca16358b0b59a10bf1",
+      "titulo": "Nota Técnica 2026.005 v1.01 - Publicada em 02/12/2026",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "024311e4533c370b6078",
+      "titulo": "Nota Técnica 2026.007 v1.11 - Publicada em 30/10/2026",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "1fa3185c5c1838b0dbcc",
+      "titulo": "Nota Técnica 2026.002 v.1.11 - Publicada em 01/10/2026",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "c5181673c04b2b6ae87f",
+      "titulo": "Nota Técnica 2023.003 v.1.40 - Publicada em 25/09/2026",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "051059fb9692ba371dae",
+      "titulo": "Nota Técnica 2026.009 v.1.00 - Publicada em 09/09/2026",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "292776f977d42b63ab78",
+      "titulo": "Nota Técnica 2014.001 v.1.41 - Publicada em 04/08/2026",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "52a5c49d641c8ebd4947",
+      "titulo": "Nota Técnica 2026.001 v.1.02b - Publicada em 31/07/2026",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "679678c453a2c0297f21",
+      "titulo": "Nota Técnica 2026.004 v.1.01 - Publicada em 08/06/2026",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "674bd8c723303aef73ec",
+      "titulo": "Nota Técnica 2026.003 v.1.00 - Publicada em 25/05/2026",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "cc596a812214e76a75c7",
+      "titulo": "Nota Técnica 2024.003 v.1.10 - Publicada em 11/05/2026",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "b96f29fced59061f2991",
+      "titulo": "Nota Técnica 2020.001 v.1.60 - Publicada em 23/04/2026",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "5464a47311ae0193d6bd",
+      "titulo": "Nota Técnica 2022.002 v.1.30a - Publicada em 26/03/2026",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "57dc2ac744bd346fe71d",
+      "titulo": "Nota Técnica 2023.002 v.1.01 - Publicada em 18/11/2025",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "f3e9d1be1f3d21c81018",
+      "titulo": "Nota Técnica 2018.005 v.1.52 - Publicada em 10/07/2025",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "ea6e003206492d85a980",
+      "titulo": "Nota Técnica 2023.001 v.1.60 - Publicada em 09/06/2025",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "555ad207b9380047cf43",
+      "titulo": "Nota Técnica 2021.002 v.1.12 - Publicada em 28/01/2025",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "82fb4e92632b4125e5af",
+      "titulo": "Nota Técnica 2015.001 v.1.30 - Publicada em 06/12/2024",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "caa637c8e5fcdfe8bc13",
+      "titulo": "Nota Técnica 2022.005 v.1.11 - Publicada em 11/10/2024",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "6b5c04c72b651882a780",
+      "titulo": "Nota Técnica 2023.004 v.1.20 - Publicada em 07/10/2024",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "68e697ef140133a1c0ef",
+      "titulo": "Nota Técnica 2024.001 v.1.20 - Publicada em 29/08/2024",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "6cdf086bfbe4203f5829",
+      "titulo": "Nota Técnica 2020.007 v.1.40 - Publicada em 02/08/2024",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "198258d438246a9a1390",
+      "titulo": "Nota Técnica 2025.002 v.1.60 - Publicada em 04/12/2026",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "272ce8830f54c18ba66a",
+      "titulo": "Nota Técnica 2026.008 v1.01 - Publicada em 30/10/2026",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "d7dce2069a1c298500cd",
+      "titulo": "Nota Técnica 2026.006 v1.01 - Publicada em 30/10/2026",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "e25976620563fe38769f",
+      "titulo": "Nota Técnica 2026.005 v1.00 - Publicada em 30/10/2026",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "82baf4aa9ef1ee1ec65d",
+      "titulo": "Nota Técnica 2025.002 v1.53 - Publicada em 30/10/2026",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "56175566ede9782d0107",
+      "titulo": "Nota Técnica 2026.007 v.1.10 - Publicada em 01/10/2026",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "a68eb7070a7f666a9e53",
+      "titulo": "Nota Técnica 2026.008 v.1.00 - Publicada em 01/10/2026",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "32df3f142b0b4aef3efa",
+      "titulo": "Nota Técnica 2025.002 v.1.52 - Publicada em 01/10/2026",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "1e7d0f5f60b749bdd4b4",
+      "titulo": "Nota Técnica 2026.010 v.1.00 - Publicada em 01/10/2026",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "eeaeeb091cae0e5e13c0",
+      "titulo": "Nota Técnica 2026.002 v.1.10a - Publicada em 25/08/2026",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "b958dd903d4000538a54",
+      "titulo": "Nota Técnica 2026.006 v.1.00 - Publicada em 25/08/2026",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "91a3e17512b677b4ecd0",
+      "titulo": "Nota Técnica 2026.007 v.1.00 - Publicada em 04/08/2026",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "04d9dc7dc7c5aa7f1c80",
+      "titulo": "Nota Técnica 2026.002 v.1.10 - Publicada em 04/08/2026",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "1b5ef076e5d77c1219ec",
+      "titulo": "Nota Técnica 2025.002 v.1.51 - Publicada em 04/08/2026",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "e5b0e62fd6777c8d0e9e",
+      "titulo": "Nota Técnica 2023.003 v.1.30 - Publicada em 29/07/2026",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "3e6a0ba1493f7cc43a5e",
+      "titulo": "Nota Técnica 2014.001 v.1.40 - Publicada em 15/07/2026",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "faec24478803c3964c13",
+      "titulo": "Nota Técnica 2026.001 v.1.02a - Publicada em 23/06/2026",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "59a0102438aee3d81ba4",
+      "titulo": "Nota Técnica 2026.001 v.1.02 - Publicada em 09/06/2026",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "77f50f822ba561ae75bb",
+      "titulo": "Nota Técnica 2025.002 v.1.50 - Publicada em 03/06/2026",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "02acfee1df9d556f2250",
+      "titulo": "Nota Técnica 2026.002 v.1.00 - Publicada em 25/05/2026",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "1e8ffc322ba1cb78c3d3",
+      "titulo": "Nota Técnica 2025.002 v.1.40 - Publicada em 20/05/2026",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "41f654c20d17149c9902",
+      "titulo": "Nota Técnica 2026.004 v.1.00 - Publicada em 30/04/2026",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "6f059a524c9c65175d61",
+      "titulo": "Nota Técnica 2025.002 v.1.36 - Publicada em 30/04/2026",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "9457cc9ee06d45788154",
+      "titulo": "Nota Técnica 2026.001 v.1.00 - Publicada em 22/04/2026",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "950c82b8467d6292f438",
+      "titulo": "Nota Técnica 2025.002 v.1.35 - Publicada em 31/03/2026",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "a08875d977bdb47059af",
+      "titulo": "Nota Técnica 2024.003 v.1.09 - Publicada em 11/03/2026",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "470cec3dafc7c9dc6b03",
+      "titulo": "Nota Técnica 2022.002 v.1.30 - Publicada em 02/03/2026",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "e6c0a4e611240066d822",
+      "titulo": "Nota Técnica 2025.002 v.1.34 - Publicada em 04/12/2025",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "3b3761a2ceb0128a7ed7",
+      "titulo": "Nota Técnica 2025.002 v.1.33 - Publicada em 02/12/2025",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "b55ada0b2a435147ddee",
+      "titulo": "Nota Técnica 2025.002 v.1.32 - Publicada em 25/11/2025",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "0222ca9620c6a2f1455b",
+      "titulo": "Nota Técnica 2025.002 v.1.31 - Publicada em 11/11/2025",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "ad9be708254ae89e7089",
+      "titulo": "Nota Técnica 2022.002 v.1.20 - Publicada em 11/11/2025",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "5ee2b2f2e54b57a4e5e8",
+      "titulo": "Nota Técnica 2024.003 v.1.08 - Publicada em 24/10/2025",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "5ecf6ac454d92e0b9088",
+      "titulo": "Nota Técnica 2024.003 v.1.07 - Publicada em 03/10/2025",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "224c2b275732e06860db",
+      "titulo": "Nota Técnica 2025.002 v.1.30 - Publicada em 03/10/2025",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "43eae40a851f11e55da2",
+      "titulo": "Nota Técnica 2025.001 v.1.02 - Publicada em 02/09/2025",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "1fbeca5915bd5222eb0c",
+      "titulo": "Nota Técnica 2024.003 v.1.06 - Publicada em 27/06/2025",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "458563debff7b73001e4",
+      "titulo": "Nota Técnica 2025.001 v.1.01 - Publicada em 26/06/2025",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "a5e7c89c3ad8e46e791d",
+      "titulo": "Nota Técnica 2024.003 v.1.05 - Publicada em 10/06/2025",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "27c3be6ca7583fe2821e",
+      "titulo": "Nota Técnica 2024.003 v.1.04 - Publicada em 27/05/2025",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "45b5ac2bd0bd3e36c1c7",
+      "titulo": "Nota Técnica 2025.001 v.1.00 - Publicada em 25/03/2025",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "d5765bf1b20a5d0b1996",
+      "titulo": "Nota Técnica 2024.003 v.1.03 - Publicada em 24/02/2025",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "74b2b8d9965b841e8b76",
+      "titulo": "Nota Técnica 2024.003 v.1.01 - Publicada em 09/10/2024",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
+    {
+      "id": "c9cc541ac05588a11c3a",
+      "titulo": "Nota Técnica 2023.003 v.1.20 - Publicada em 08/10/2024",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "detectado_em": "2026-12-18T19:07:29+00:00"
+    },
     {
       "id": "693ee60442283a024760",
       "titulo": "Simples Nacional 2027: prazo para conferir e informar receitas anteriores termina em 20 de dezembro",
