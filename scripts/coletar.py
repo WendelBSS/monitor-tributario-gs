@@ -4,7 +4,7 @@ from datetime import datetime, timezone
 from urllib.parse import urljoin, urlparse
 import requests
 import urllib3
-   urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
+urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 from bs4 import BeautifulSoup
 ROOT=Path(__file__).resolve().parents[1]
 DATA=ROOT/'dados/noticias.json'
