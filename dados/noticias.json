@@ -1,1 +1,172 @@
-{"noticias":[]}
+{
+  "ultima_consulta_utc": "2026-12-18T14:00:16+00:00",
+  "fontes_ok": [
+    "Receita Federal"
+  ],
+  "falhas": [
+    "Portal NF-e: HTTPSConnectionPool(host='www.nfe.fazenda.gov.br', port=443): Max retries exceeded with url: /portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY= (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
+  ],
+  "noticias": [
+    {
+      "id": "693ee60442283a024760",
+      "titulo": "Simples Nacional 2027: prazo para conferir e informar receitas anteriores termina em 20 de dezembro",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-2027-prazo-para-conferir-e-informar-receitas-anteriores-termina-em-20-de-dezembro",
+      "fonte": "Receita Federal",
+      "detectado_em": "2026-12-18T14:00:15+00:00"
+    },
+    {
+      "id": "e04f3d4014e5f3f776ec",
+      "titulo": "Portal Tributação sobre o Consumo fica temporariamente indisponível, mas acesso ao sistema de opção pelo regime regular permanece disponível",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/portal-tributacao-sobre-o-consumo-fica-temporariamente-indisponivel-mas-acesso-ao-sistema-de-opcao-pelo-regime-regular-permanece-disponivel",
+      "fonte": "Receita Federal",
+      "detectado_em": "2026-12-18T14:00:15+00:00"
+    },
+    {
+      "id": "4df1bee2ee0545c64135",
+      "titulo": "Receita Federal e Comitê Gestor ampliam prazo para pagar CBS e IBS de janeiro a outubro de 2027",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027",
+      "fonte": "Receita Federal",
+      "detectado_em": "2026-12-18T14:00:15+00:00"
+    },
+    {
+      "id": "62fba8dcbb464c1982cd",
+      "titulo": "Prazo para cancelamento das opções pelo Simples Nacional e pelo regime regular do IBS e da CBS termina em 20 de dezembro",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/prazo-para-cancelamento-das-opcoes-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs-termina-em-20-de-dezembro",
+      "fonte": "Receita Federal",
+      "detectado_em": "2026-12-18T14:00:15+00:00"
+    },
+    {
+      "id": "a2dfa002bc9bddf41b81",
+      "titulo": "Receita Federal regulamenta a utilização de saldos credores da não-cumulatividade de PIS/Pasep e de Cofins para compensação com a CBS",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-regulamenta-a-utilizacao-de-saldos-credores-da-nao-cumulatividade-de-pis-pasep-e-de-cofins-para-compensacao-com-a-cbs",
+      "fonte": "Receita Federal",
+      "detectado_em": "2026-12-18T14:00:15+00:00"
+    },
+    {
+      "id": "184947d4160e88f35d65",
+      "titulo": "Comunicado - Cashback Desconto da Contribuição sobre Bens e Serviços (CBS)",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-cashback-desconto-da-contribuicao-sobre-bens-e-servicos-cbs",
+      "fonte": "Receita Federal",
+      "detectado_em": "2026-12-18T14:00:15+00:00"
+    },
+    {
+      "id": "2796ee5f204c491de1d0",
+      "titulo": "Reforma Tributária: Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos",
+      "fonte": "Receita Federal",
+      "detectado_em": "2026-12-18T14:00:15+00:00"
+    },
+    {
+      "id": "aa3389b36fc49958618b",
+      "titulo": "Liberadas novas APIs para Apuração de CBS",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/liberadas-novas-apis-para-apuracao-de-cbs",
+      "fonte": "Receita Federal",
+      "detectado_em": "2026-12-18T14:00:15+00:00"
+    },
+    {
+      "id": "fb354fa57802385e172d",
+      "titulo": "Reforma Tributária do Consumo: Ambiente Beta da CBS será fechado a partir de 14 de dezembro para preparar entrada em produção",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-do-consumo-ambiente-beta-da-cbs-sera-fechado-a-partir-de-14-de-dezembro-para-preparar-entrada-em-producao",
+      "fonte": "Receita Federal",
+      "detectado_em": "2026-12-18T14:00:15+00:00"
+    },
+    {
+      "id": "204559994624db695f86",
+      "titulo": "Nota Técnica amplia flexibilidade para implementação da Reforma Tributária",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-tecnica-amplia-flexibilidade-para-implementacao-da-reforma-tributaria",
+      "fonte": "Receita Federal",
+      "detectado_em": "2026-12-18T14:00:15+00:00"
+    },
+    {
+      "id": "9d13c4a4b5d967c0e6ad",
+      "titulo": "Receita Federal e Comitê Gestor do IBS prorrogam até 15 de dezembro prazo para opção de cooperativas pelo regime específico do IBS e da CBS",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-ibs-e-da-cbs",
+      "fonte": "Receita Federal",
+      "detectado_em": "2026-12-18T14:00:15+00:00"
+    },
+    {
+      "id": "1231d5ca1b5cd143aa93",
+      "titulo": "MF e CGIBS aperfeiçoam regulamento da CBS e do IBS para ampliar segurança jurídica e facilitar implementação da reforma tributária",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica-e-facilitar-implementacao-da-reforma-tributaria",
+      "fonte": "Receita Federal",
+      "detectado_em": "2026-12-18T14:00:15+00:00"
+    },
+    {
+      "id": "f082521badab8e6182fd",
+      "titulo": "Programa de conformidade reconhece boa-fé do contribuinte na transição da reforma tributária",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria",
+      "fonte": "Receita Federal",
+      "detectado_em": "2026-12-18T14:00:15+00:00"
+    },
+    {
+      "id": "7bfd6f618ece85c01e4b",
+      "titulo": "Receita Federal e CGIBS esclarecem emissão de documento fiscal por condomínios",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-e-cgibs-esclarecem-emissao-de-documento-fiscal-por-condominios",
+      "fonte": "Receita Federal",
+      "detectado_em": "2026-12-18T14:00:15+00:00"
+    },
+    {
+      "id": "c4febc7c52abf8d6fd2e",
+      "titulo": "Receita Federal realiza live sobre o novo PGDAS no contexto da Reforma Tributária",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/receita-federal-realiza-live-sobre-o-novo-pgdas-no-contexto-da-reforma-tributaria",
+      "fonte": "Receita Federal",
+      "detectado_em": "2026-12-18T14:00:15+00:00"
+    },
+    {
+      "id": "98cb87ed5a4327bc5b39",
+      "titulo": "Comitê Gestor do Simples Nacional publica novas regras para o Simples Nacional e para a transição da Reforma Tributária",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria",
+      "fonte": "Receita Federal",
+      "detectado_em": "2026-12-18T14:00:15+00:00"
+    },
+    {
+      "id": "9349dda32cc43e078aab",
+      "titulo": "Receita Federal amplia acesso ao Ambiente de Produção Restrita do Piloto da CBS",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-amplia-acesso-ao-ambiente-de-producao-restrita-do-piloto-da-cbs",
+      "fonte": "Receita Federal",
+      "detectado_em": "2026-12-18T14:00:15+00:00"
+    },
+    {
+      "id": "21f7e7187ba404f30d6b",
+      "titulo": "Receita Federal, CGIBS e CFC vão orientar mais de 25 mil profissionais da contabilidade sobre destaque de CBS/IBS em documentos fiscais",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-cgibs-e-cfc-vao-orientar-mais-de-25-mil-profissionais-da-contabilidade-sobre-destaque-de-cbs-ibs-em-documentos-fiscais",
+      "fonte": "Receita Federal",
+      "detectado_em": "2026-12-18T14:00:15+00:00"
+    },
+    {
+      "id": "96965d92f806f1c17d97",
+      "titulo": "RFB e CGIBS alinham próximos passos da implementação da Reforma e reforçam compromisso com a conformidade tributária",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/rfb-e-cgibs-alinham-proximos-passos-da-implementacao-da-reforma-e-reforcam-compromisso-com-a-conformidade-tributaria",
+      "fonte": "Receita Federal",
+      "detectado_em": "2026-12-18T14:00:15+00:00"
+    },
+    {
+      "id": "0e51107de849e10019e1",
+      "titulo": "A Receita Federal divulga a atualização dos números referentes às solicitações de opção pelo Simples Nacional e pelo regime regular do IBS e da CBS",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/a-receita-federal-divulga-a-atualizacao-dos-numeros-referentes-as-solicitacoes-de-opcao-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs",
+      "fonte": "Receita Federal",
+      "detectado_em": "2026-12-18T14:00:15+00:00"
+    },
+    {
+      "id": "67f3408cb4ce4b6b54d3",
+      "titulo": "Virando a Chave na Reforma Tributária: API do RAD - documentação técnica já está disponível",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/virando-a-chave-para-a-reforma-tributaria-api-para-emissao-do-rad-ja-esta-disponivel",
+      "fonte": "Receita Federal",
+      "detectado_em": "2026-12-18T14:00:15+00:00"
+    },
+    {
+      "id": "34bdc132221ebb8d58df",
+      "titulo": "Receita Federal publica primeiro código-fonte aberto no GitHub e amplia transparência da Reforma Tributária",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-publica-primeiro-codigo-fonte-aberto-no-github-e-amplia-transparencia-da-reforma-tributaria",
+      "fonte": "Receita Federal",
+      "detectado_em": "2026-12-18T14:00:15+00:00"
+    },
+    {
+      "id": "b09a0ce8925a3f83c0bc",
+      "titulo": "PGDAS-D é atualizado para atender à Reforma Tributária a partir de novembro de 2026",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/pgdas-d-e-atualizado-para-atender-a-reforma-tributaria-a-partir-de-novembro-de-2026",
+      "fonte": "Receita Federal",
+      "detectado_em": "2026-12-18T14:00:15+00:00"
+    }
+  ]
+}
