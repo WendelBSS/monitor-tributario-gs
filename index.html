@@ -149,7 +149,7 @@
       <div class="flex items-center gap-3 shrink-0">
         <div class="text-right">
           <p class="text-[11px] font-semibold uppercase tracking-wider text-slate-500">Progresso de Revisão</p>
-          <p class="text-xs font-bold text-slate-900"><span id="reviewedCount">0</span> / 7 alertas analisados</p>
+          <p class="text-xs font-bold text-slate-900"><span id="reviewedCount">0</span> / 9 alertas analisados</p>
         </div>
         <div class="w-28 h-2.5 bg-slate-100 rounded-full overflow-hidden border border-slate-200">
           <div id="progressBar" class="h-full bg-gradient-to-r from-blue-500 to-emerald-500 transition-all duration-300" style="width: 0%"></div>
@@ -187,12 +187,37 @@
       <div id="ncmResults" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3"></div>
     </section>
 
+    <!-- Seção Automática: Feed em Tempo Real (dados/noticias.json) -->
+    <section class="bg-white rounded-2xl p-5 border border-emerald-200/80 shadow-sm space-y-4">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div class="flex items-center gap-2.5">
+          <div class="w-9 h-9 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0">
+            <span class="w-2.5 h-2.5 rounded-full bg-emerald-500 pulse-dot"></span>
+          </div>
+          <div>
+            <h2 class="text-base font-bold text-slate-900">Feed Automático em Tempo Real</h2>
+            <p id="autoFeedMeta" class="text-xs text-slate-500">Carregando últimas coletas de <code class="font-mono">dados/noticias.json</code>...</p>
+          </div>
+        </div>
+        <div class="flex flex-wrap items-center gap-1.5">
+          <button type="button" onclick="filtrarFeedAuto('todas')" data-feed-filter="todas" class="feed-filter-btn px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-900 text-white cursor-pointer">Todas</button>
+          <button type="button" onclick="filtrarFeedAuto('Portal NF-e')" data-feed-filter="Portal NF-e" class="feed-filter-btn px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-sky-100 hover:text-sky-800 cursor-pointer">Portal NF-e</button>
+          <button type="button" onclick="filtrarFeedAuto('Receita Federal')" data-feed-filter="Receita Federal" class="feed-filter-btn px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-indigo-100 hover:text-indigo-800 cursor-pointer">Receita Federal</button>
+          <a href="novidades.html" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-lg text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200 hover:bg-emerald-100 transition">Abrir novidades.html ↗</a>
+        </div>
+      </div>
+
+      <div id="autoFeedGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+        <p class="text-xs text-slate-500 col-span-full">Consultando fonte automática...</p>
+      </div>
+    </section>
+
     <!-- KPIs / Semáforo de Impacto -->
     <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
       <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm flex items-center justify-between">
         <div>
           <p class="text-xs font-semibold uppercase tracking-wider text-slate-500">Total de Alertas</p>
-          <p class="text-3xl font-extrabold text-slate-900 mt-1">7</p>
+          <p class="text-3xl font-extrabold text-slate-900 mt-1">9</p>
           <p class="text-xs text-slate-500 mt-1">3 blocos monitorados</p>
         </div>
         <div class="w-12 h-12 rounded-2xl bg-slate-100 flex items-center justify-center">
@@ -216,8 +241,8 @@
       <div onclick="filtrarPorUrgencia('atencao')" class="bg-white rounded-2xl p-5 border border-amber-200 shadow-sm flex items-center justify-between cursor-pointer hover:bg-amber-50/40 transition">
         <div>
           <p class="text-xs font-bold uppercase tracking-wider text-amber-600">Atenção / Análise</p>
-          <p class="text-3xl font-extrabold text-amber-700 mt-1">3</p>
-          <p class="text-xs text-amber-700/80 mt-1">Convênio 52/91 e NTs RTC</p>
+          <p class="text-3xl font-extrabold text-amber-700 mt-1">4</p>
+          <p class="text-xs text-amber-700/80 mt-1">Conv. 52/91, 167/26 e NTs</p>
         </div>
         <div class="w-12 h-12 rounded-2xl bg-amber-100 flex items-center justify-center">
           <span class="w-4 h-4 rounded-full bg-amber-500 shadow-sm"></span>
@@ -227,8 +252,8 @@
       <div onclick="filtrarPorUrgencia('informativo')" class="bg-white rounded-2xl p-5 border border-emerald-200 shadow-sm flex items-center justify-between cursor-pointer hover:bg-emerald-50/40 transition">
         <div>
           <p class="text-xs font-bold uppercase tracking-wider text-emerald-600">Informativo</p>
-          <p class="text-3xl font-extrabold text-emerald-700 mt-1">2</p>
-          <p class="text-xs text-emerald-700/80 mt-1">Gecex 998 e NTs auxiliares</p>
+          <p class="text-3xl font-extrabold text-emerald-700 mt-1">3</p>
+          <p class="text-xs text-emerald-700/80 mt-1">Conv. 169/26, Gecex e NTs</p>
         </div>
         <div class="w-12 h-12 rounded-2xl bg-emerald-100 flex items-center justify-center">
           <span class="w-4 h-4 rounded-full bg-emerald-500 shadow-sm"></span>
@@ -278,9 +303,9 @@
                   AÇÃO IMEDIATA
                 </span>
               </td>
-              <td class="px-5 py-3.5 font-semibold text-slate-900">STF — ADIs 8.053 e 8.071 (CBS)</td>
-              <td class="px-5 py-3.5 text-slate-600">Indeferida cautelar; mantido cronograma de jan/2027 (alíquota CBS 10,5%). Referendo no Plenário Virtual.</td>
-              <td class="px-5 py-3.5 whitespace-nowrap font-medium text-red-700">Até 12h de 18/12/2026</td>
+              <td class="px-5 py-3.5 font-semibold text-slate-900">STF — ADIs 8.053 e 8.071 (CBS/IBS)</td>
+              <td class="px-5 py-3.5 text-slate-600">STF formou maioria para negar adiamento da aplicação da CBS e do IBS em 1º/01/2027.</td>
+              <td class="px-5 py-3.5 whitespace-nowrap font-medium text-red-700">Vigência: 01/01/2027</td>
             </tr>
             <tr class="summary-row hover:bg-slate-50/80 transition" data-urgency="acao">
               <td class="px-5 py-3.5 whitespace-nowrap">
@@ -292,6 +317,28 @@
               <td class="px-5 py-3.5 font-semibold text-slate-900">Ato Conjunto RFB/CGIBS nº 15/2026</td>
               <td class="px-5 py-3.5 text-slate-600">Prazos escalonados e saldo estimado para IBS e CBS em 2027 (exceto importação)</td>
               <td class="px-5 py-3.5 whitespace-nowrap font-medium text-slate-800">Apurações de jan a out/2027</td>
+            </tr>
+            <tr class="summary-row hover:bg-slate-50/80 transition" data-urgency="atencao">
+              <td class="px-5 py-3.5 whitespace-nowrap">
+                <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-bold bg-amber-100 text-amber-800 border border-amber-200">
+                  <span class="w-2 h-2 rounded-full bg-amber-500"></span>
+                  ATENÇÃO / ANÁLISE
+                </span>
+              </td>
+              <td class="px-5 py-3.5 font-semibold text-slate-900">Convênio ICMS nº 167/2026</td>
+              <td class="px-5 py-3.5 text-slate-600">Percentual de 20,73% para operações sujeitas à alíquota interestadual de 4% (DOU 18/12/2026).</td>
+              <td class="px-5 py-3.5 whitespace-nowrap font-medium text-amber-700">Efeitos: 01/01/2027</td>
+            </tr>
+            <tr class="summary-row hover:bg-slate-50/80 transition" data-urgency="informativo">
+              <td class="px-5 py-3.5 whitespace-nowrap">
+                <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800 border border-emerald-200">
+                  <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+                  INFORMATIVO
+                </span>
+              </td>
+              <td class="px-5 py-3.5 font-semibold text-slate-900">Convênio ICMS nº 169/2026</td>
+              <td class="px-5 py-3.5 text-slate-600">Transação resolutiva de litígios de ICMS (inclui <strong>Espírito Santo</strong> no rol autorizado).</td>
+              <td class="px-5 py-3.5 whitespace-nowrap font-medium text-slate-800">DOU 18/12/2026</td>
             </tr>
             <tr class="summary-row hover:bg-slate-50/80 transition" data-urgency="atencao">
               <td class="px-5 py-3.5 whitespace-nowrap">
@@ -342,6 +389,60 @@
         </div>
 
         <!-- Card 1.1 -->
+        <article class="news-card card-hover bg-white rounded-2xl p-5 border border-amber-200/80 shadow-sm flex flex-col justify-between" data-urgency="atencao">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-bold bg-amber-100 text-amber-800 border border-amber-200">
+                <span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>
+                ATENÇÃO / ANÁLISE
+              </span>
+              <span class="text-xs font-medium text-amber-700">DOU: 18/12/2026</span>
+            </div>
+            <h4 class="text-sm font-bold text-slate-900 leading-snug">Convênio ICMS nº 167/2026</h4>
+            <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+              Publicado em <strong>18/12/2026</strong>, fixa o percentual de <strong>20,73%</strong> para operações sujeitas à alíquota interestadual de <strong>4%</strong> (produtos importados/com conteúdo de importação), com efeitos a partir de <strong>01/01/2027</strong>. Validar parametrização nas operações RJ e ES.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2 text-xs">
+            <a href="https://www.legisweb.com.br/legislacao/?id=506369" target="_blank" rel="noopener noreferrer" class="font-semibold text-blue-600 hover:text-blue-800 inline-flex items-center gap-1">
+              LegisWeb / DOU
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+            </a>
+            <label class="inline-flex items-center gap-1.5 text-slate-500 hover:text-emerald-700 cursor-pointer select-none">
+              <input type="checkbox" onchange="marcarRevisado(this)" class="review-check rounded border-slate-300 text-emerald-600 focus:ring-emerald-500">
+              <span>Revisado</span>
+            </label>
+          </div>
+        </article>
+
+        <!-- Card 1.1b -->
+        <article class="news-card card-hover bg-white rounded-2xl p-5 border border-slate-200 shadow-sm flex flex-col justify-between" data-urgency="informativo">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-bold bg-emerald-100 text-emerald-800 border border-emerald-200">
+                <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+                INFORMATIVO
+              </span>
+              <span class="text-xs font-medium text-slate-500">DOU: 18/12/2026</span>
+            </div>
+            <h4 class="text-sm font-bold text-slate-900 leading-snug">Convênio ICMS nº 169/2026 (Filial ES)</h4>
+            <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+              Altera o Convênio ICMS nº 44/2026 (transação resolutiva de litígios administrativos de ICMS), mantendo o <strong>Espírito Santo</strong> no rol de Estados autorizados e incluindo Amazonas e Roraima. Vigência após ratificação nacional no DOU.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2 text-xs">
+            <a href="https://www.legisweb.com.br/legislacao/?id=506385" target="_blank" rel="noopener noreferrer" class="font-semibold text-blue-600 hover:text-blue-800 inline-flex items-center gap-1">
+              LegisWeb / DOU
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+            </a>
+            <label class="inline-flex items-center gap-1.5 text-slate-500 hover:text-emerald-700 cursor-pointer select-none">
+              <input type="checkbox" onchange="marcarRevisado(this)" class="review-check rounded border-slate-300 text-emerald-600 focus:ring-emerald-500">
+              <span>Revisado</span>
+            </label>
+          </div>
+        </article>
+
+        <!-- Card 1.2 (Gecex) -->
         <article class="news-card card-hover bg-white rounded-2xl p-5 border border-slate-200 shadow-sm flex flex-col justify-between" data-urgency="informativo">
           <div>
             <div class="flex items-center justify-between gap-2 mb-3">
@@ -351,14 +452,14 @@
               </span>
               <span class="text-xs font-medium text-slate-500">09/12/2026</span>
             </div>
-            <h4 class="text-sm font-bold text-slate-900 leading-snug">Resolução Gecex nº 998/2026</h4>
+            <h4 class="text-sm font-bold text-slate-900 leading-snug">Resolução Gecex nº 998/2026 (LETPI / NCMs)</h4>
             <p class="text-sm text-slate-600 mt-2 leading-relaxed">
-              Inclui itens no Anexo IX da Resolução Gecex nº 272/2021 (ex.: NCM <code class="px-1 py-0.5 bg-slate-100 rounded text-xs font-mono text-slate-800">4010.11.00</code> correias transportadoras reforçadas com metal e <code class="px-1 py-0.5 bg-slate-100 rounded text-xs font-mono text-slate-800">7005.29.00</code>). Avaliar correlação com insumos técnicos.
+              Inclui itens no Anexo IX da Resolução Gecex nº 272/2021 (ex.: NCM <strong>4010.11.00</strong> — correias transportadoras reforçadas com metal — e <strong>7005.29.00</strong>). Avaliar correlação com insumos técnicos da operação.
             </p>
           </div>
-          <div class="mt-4 pt-3 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2 text-xs">
+          <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
             <a href="https://www.legisweb.com.br/legislacao/?id=505811" target="_blank" rel="noopener noreferrer" class="font-semibold text-blue-600 hover:text-blue-800 inline-flex items-center gap-1">
-              LegisWeb
+              LegisWeb / MDIC
               <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
             </a>
             <label class="inline-flex items-center gap-1.5 text-slate-500 hover:text-emerald-700 cursor-pointer select-none">
@@ -501,16 +602,16 @@
                 <span class="w-1.5 h-1.5 rounded-full bg-red-600 pulse-dot"></span>
                 AÇÃO IMEDIATA
               </span>
-              <span class="text-xs font-medium text-red-700">17–18/12/2026</span>
+              <span class="text-xs font-medium text-red-700">Atualizado 18/12/2026</span>
             </div>
-            <h4 class="text-base font-bold text-slate-900 leading-snug">STF — ADIs 8.053 e 8.071 (Cronograma CBS 2027)</h4>
+            <h4 class="text-base font-bold text-slate-900 leading-snug">STF — ADIs 8.053 e 8.071 (Placar 6 a 0)</h4>
             <p class="text-sm text-slate-600 mt-2 leading-relaxed">
-              O relator Min. Dias Toffoli indeferiu as liminares contra o início da CBS em <strong>janeiro/2027</strong> (alíquota de referência de <strong>10,5%</strong>), mantendo o cronograma. A sessão extraordinária do Plenário Virtual para referendo encerra às <strong>12h de 18/12/2026</strong>.
+              O <strong>STF formou maioria (6 a 0)</strong> para manter o início da cobrança de <strong>CBS e IBS em 1º/01/2027</strong>, acompanhando a liminar do Min. Dias Toffoli. Os demais ministros têm até as <strong>23h59 desta sexta-feira (18/12/2026)</strong> para registrar voto no Plenário Virtual.
             </p>
           </div>
           <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
-            <a href="https://www.sincovaganoticias.com.br/os-prazos-para-pagamento-do-saldo-definitivo-da-cbs-e-do-ibs-sao-ampliados-ato-conjunto-rfb-cgibs-no-15-2026-mix-legal-316-2026/" target="_blank" rel="noopener noreferrer" class="font-semibold text-red-700 hover:text-red-900 inline-flex items-center gap-1">
-              Referência Jurídica
+            <a href="https://www.migalhas.com.br/quentes/470841/stf-forma-maioria-para-manter-cobranca-de-ibs-e-cbs-em-2027" target="_blank" rel="noopener noreferrer" class="font-semibold text-red-700 hover:text-red-900 inline-flex items-center gap-1">
+              Migalhas / STF
               <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
             </a>
             <label class="inline-flex items-center gap-1.5 text-slate-500 hover:text-emerald-700 cursor-pointer select-none">
@@ -817,6 +918,101 @@
     // Inicializa a mensagem orientativa da análise de NCM
     buscarNcmPorDescricao();
 
+    // Estado do feed automático lido de dados/noticias.json
+    let noticiasAutoCache = [];
+    let filtroFeedAtual = 'todas';
+
+    /**
+     * Filtra o feed automático por fonte (todas, Portal NF-e, Receita Federal).
+     */
+    function filtrarFeedAuto(fonte) {
+      filtroFeedAtual = fonte;
+      document.querySelectorAll('.feed-filter-btn').forEach(btn => {
+        const ativo = btn.dataset.feedFilter === fonte;
+        btn.classList.toggle('bg-slate-900', ativo);
+        btn.classList.toggle('text-white', ativo);
+        btn.classList.toggle('bg-slate-100', !ativo);
+        btn.classList.toggle('text-slate-700', !ativo);
+      });
+      renderizarFeedAuto();
+    }
+
+    /**
+     * Renderiza até 9 itens mais recentes do arquivo dados/noticias.json.
+     */
+    function renderizarFeedAuto() {
+      const grid = document.getElementById('autoFeedGrid');
+      if (!grid) return;
+
+      const filtradas = (filtroFeedAtual === 'todas'
+        ? noticiasAutoCache
+        : noticiasAutoCache.filter(n => n.fonte === filtroFeedAtual)
+      ).slice(0, 9);
+
+      if (!filtradas.length) {
+        grid.innerHTML = '<p class="text-xs text-slate-500 col-span-full">Nenhuma notícia encontrada para esta fonte.</p>';
+        return;
+      }
+
+      grid.innerHTML = filtradas.map(item => {
+        const isNfe = item.fonte === 'Portal NF-e';
+        const badgeClass = isNfe
+          ? 'bg-sky-100 text-sky-800 border-sky-200'
+          : 'bg-indigo-100 text-indigo-800 border-indigo-200';
+        const dataDetectado = item.detectado_em
+          ? new Date(item.detectado_em).toLocaleDateString('pt-BR')
+          : '';
+
+        return `
+          <article class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 hover:border-emerald-300 transition flex flex-col justify-between gap-2">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-1.5">
+                <span class="text-[10px] font-bold px-2 py-0.5 rounded-full border ${badgeClass}">${item.fonte}</span>
+                <span class="text-[10px] text-slate-500">${dataDetectado}</span>
+              </div>
+              <h4 class="text-xs font-semibold text-slate-900 leading-snug">${item.titulo}</h4>
+            </div>
+            <div class="pt-2 border-t border-slate-200/70">
+              <a href="${item.url}" target="_blank" rel="noopener noreferrer" class="text-[11px] font-semibold text-blue-600 hover:text-blue-800 inline-flex items-center gap-1">
+                Abrir fonte oficial ↗
+              </a>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    /**
+     * Carrega automaticamente dados/noticias.json atualizado pelo GitHub Actions.
+     */
+    async function carregarFeedAutomatico() {
+      const meta = document.getElementById('autoFeedMeta');
+      const grid = document.getElementById('autoFeedGrid');
+      try {
+        const resp = await fetch(`dados/noticias.json?t=${Date.now()}`, { cache: 'no-store' });
+        if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+        const data = await resp.json();
+
+        noticiasAutoCache = Array.isArray(data.noticias) ? data.noticias : [];
+        const ultima = data.ultima_consulta_utc
+          ? new Date(data.ultima_consulta_utc).toLocaleString('pt-BR')
+          : 'indisponível';
+        const falhas = Array.isArray(data.falhas) ? data.falhas.length : 0;
+
+        if (meta) {
+          meta.innerHTML = `Última coleta: <strong>${ultima}</strong> • Fontes OK: <strong>${(data.fontes_ok || []).join(', ')}</strong> • Falhas: <strong>${falhas}</strong>`;
+        }
+        renderizarFeedAuto();
+      } catch (err) {
+        if (meta) meta.textContent = 'Não foi possível ler dados/noticias.json neste ambiente.';
+        if (grid) {
+          grid.innerHTML = '<p class="text-xs text-slate-500 col-span-full">No GitHub Pages, o feed automático será carregado automaticamente de <code class="font-mono">dados/noticias.json</code>.</p>';
+        }
+      }
+    }
+
+    carregarFeedAutomatico();
+
     /**
      * Marca ou desmarca um alerta como revisado e atualiza a barra de progresso.
      * @param {HTMLInputElement} checkbox
@@ -839,11 +1035,13 @@
         'BOLETIM TRIBUTÁRIO DIÁRIO — 18/12/2026',
         'Matriz RJ | Filial ES | Operações Interestaduais',
         '',
-        '🔴 [AÇÃO IMEDIATA] STF ADIs 8.053 e 8.071 — Liminares indeferidas; mantido início da CBS em jan/2027 (10,5%). Referendo até 12h de 18/12/2026.',
+        '🔴 [AÇÃO IMEDIATA] STF ADIs 8.053 e 8.071 — Maioria formada para negar adiamento da CBS e do IBS em 01/01/2027.',
         '🔴 [AÇÃO IMEDIATA] Ato Conjunto RFB/CGIBS nº 15/2026 — Prazos escalonados IBS/CBS (jan–out/2027), exceto importações.',
+        '🟡 [ATENÇÃO] Convênio ICMS nº 167/2026 (DOU 18/12/2026) — Percentual de 20,73% para alíquota interestadual de 4% (efeitos em 01/01/2027).',
         '🟡 [ATENÇÃO] Convênio ICMS 52/91 — Fechamento de ciclo em 31/12/2026 e revisão de créditos interestaduais.',
         '🟡 [ATENÇÃO] NT 2025.002 v.1.61 (09/12/2026) — Adequações de leiaute e validação RTC (NF-e/NFC-e).',
         '🟡 [ATENÇÃO] NT 2026.010 v.1.10 / NT 2026.011 v.1.00 (07/12/2026) — DANFE mod. 55 e eventos RTC.',
+        '🟢 [INFORMATIVO] Convênio ICMS nº 169/2026 (DOU 18/12/2026) — Transação resolutiva de litígios ICMS (mantém ES autorizado).',
         '🟢 [INFORMATIVO] Resolução Gecex nº 998/2026 (09/12/2026) — Inclusões Anexo IX (4010.11.00, 7005.29.00).',
         '🟢 [INFORMATIVO] NTs 2026.008 v1.02, 2026.006 v1.02 e 2026.005 v1.01 (02/12/2026) — Split payment e Simples.'
       ].join('\n');
