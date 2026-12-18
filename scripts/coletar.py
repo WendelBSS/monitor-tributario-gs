@@ -11,9 +11,9 @@ DATA=ROOT/'dados/noticias.json'
 SOURCES={
  'Receita Federal':'https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/ultimas-noticias',
  'Portal NF-e':'https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY='
-}response=requests.get(url,timeout=35,headers={'User-Agent':'Mozilla/5.0'},verify=False);response.raise_for_status()
+}
 def collect(name,url):
- response=requests.get(url,timeout=35,headers={'User-Agent':'Mozilla/5.0'});response.raise_for_status()
+ response=requests.get(url,timeout=35,headers={'User-Agent':'Mozilla/5.0'},verify=False);response.raise_for_status()
  soup=BeautifulSoup(response.content,'html.parser'); output=[]
  if name=='Receita Federal':
   for a in soup.select('a[href]'):
