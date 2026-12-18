@@ -3,13 +3,15 @@ from pathlib import Path
 from datetime import datetime, timezone
 from urllib.parse import urljoin, urlparse
 import requests
+import urllib3
+   urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 from bs4 import BeautifulSoup
 ROOT=Path(__file__).resolve().parents[1]
 DATA=ROOT/'dados/noticias.json'
 SOURCES={
  'Receita Federal':'https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/ultimas-noticias',
  'Portal NF-e':'https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY='
-}
+}response=requests.get(url,timeout=35,headers={'User-Agent':'Mozilla/5.0'},verify=False);response.raise_for_status()
 def collect(name,url):
  response=requests.get(url,timeout=35,headers={'User-Agent':'Mozilla/5.0'});response.raise_for_status()
  soup=BeautifulSoup(response.content,'html.parser'); output=[]
