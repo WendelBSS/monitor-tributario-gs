@@ -1,11 +1,191 @@
 {
-  "ultima_consulta_utc": "2026-12-20T11:36:27+00:00",
+  "ultima_consulta_utc": "2026-12-21T11:14:35+00:00",
   "fontes_ok": [
     "Receita Federal",
-    "Portal NF-e"
+    "Portal NF-e",
+    "SEFAZ-ES"
   ],
-  "falhas": [],
+  "falhas": [
+    "CONFAZ: HTTPSConnectionPool(host='www.confaz.fazenda.gov.br', port=443): Max retries exceeded with url: /legislacao/convenios (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.confaz.fazenda.gov.br', port=443) at 0x7f7dc3169910>, 'Connection to www.confaz.fazenda.gov.br timed out. (connect timeout=35)'))",
+    "SEFAZ-RJ: Nenhuma notícia extraída; conferir estrutura do site"
+  ],
   "noticias": [
+    {
+      "id": "3b7501924572d44b8112",
+      "titulo": "Legislação em Destaque (ICMS – IPVA – ITCMD)",
+      "url": "https://sefaz.es.gov.br/legislacao-destaque",
+      "fonte": "SEFAZ-ES",
+      "tag": "ICMS/CONFAZ",
+      "detectado_em": "2026-12-21T11:14:35+00:00"
+    },
+    {
+      "id": "7ff9e9c50e73fb68684f",
+      "titulo": "Aviso de Privacidade de Portaria",
+      "url": "https://sefaz.es.gov.br/aviso-de-privacidade-de-portaria-2",
+      "fonte": "SEFAZ-ES",
+      "tag": "Geral",
+      "detectado_em": "2026-12-21T11:14:35+00:00"
+    },
+    {
+      "id": "f2e19fb638aa35f107c5",
+      "titulo": "Registro de Autenticação de Livro Fiscal",
+      "url": "https://internet.sefaz.es.gov.br/agenciavirtual/area_restrita/livrofiscal/index.php",
+      "fonte": "SEFAZ-ES",
+      "tag": "Geral",
+      "detectado_em": "2026-12-21T11:14:35+00:00"
+    },
+    {
+      "id": "f3363da8e3dcaa167464",
+      "titulo": "DOT - Declaração de Operações Tributáveis",
+      "url": "https://sefaz.es.gov.br/dot-declaracao-de-operacoes-tributaveis",
+      "fonte": "SEFAZ-ES",
+      "tag": "Geral",
+      "detectado_em": "2026-12-21T11:14:35+00:00"
+    },
+    {
+      "id": "33288162ebbc68b2172e",
+      "titulo": "EFD - Escrituração Fiscal Digital",
+      "url": "https://sefaz.es.gov.br/Noticias",
+      "fonte": "SEFAZ-ES",
+      "tag": "NF-e / Doc. Fiscal",
+      "detectado_em": "2026-12-21T11:14:35+00:00"
+    },
+    {
+      "id": "419210212a6414a33f2b",
+      "titulo": "GIA-ST - Guia de Informação e Apuração do ICMS Substituto Tributário",
+      "url": "https://sefaz.es.gov.br/Noticias",
+      "fonte": "SEFAZ-ES",
+      "tag": "ICMS/CONFAZ",
+      "detectado_em": "2026-12-21T11:14:35+00:00"
+    },
+    {
+      "id": "79cc8bd085f57ce12f3d",
+      "titulo": "GIA-ST - Instalação Completa",
+      "url": "https://sefaz.es.gov.br/gia-st-instalacao-completa",
+      "fonte": "SEFAZ-ES",
+      "tag": "Geral",
+      "detectado_em": "2026-12-21T11:14:35+00:00"
+    },
+    {
+      "id": "c18be7519eacaf40dfe1",
+      "titulo": "Isenção de ICMS – Veículo Novo",
+      "url": "https://sefaz.es.gov.br/isencao-do-icms-formularios-2",
+      "fonte": "SEFAZ-ES",
+      "tag": "ICMS/CONFAZ",
+      "detectado_em": "2026-12-21T11:14:35+00:00"
+    },
+    {
+      "id": "662bde561c6b43c45c0f",
+      "titulo": "NFCe - Nota Fiscal de Consumidor Eletrônica",
+      "url": "https://sefaz.es.gov.br/Noticias",
+      "fonte": "SEFAZ-ES",
+      "tag": "Geral",
+      "detectado_em": "2026-12-21T11:14:35+00:00"
+    },
+    {
+      "id": "7072f7727ff4aca06eca",
+      "titulo": "Nota Fiscal Avulsa Eletrônica (NFAe)",
+      "url": "https://app.sefaz.es.gov.br/NFAe/",
+      "fonte": "SEFAZ-ES",
+      "tag": "Geral",
+      "detectado_em": "2026-12-21T11:14:35+00:00"
+    },
+    {
+      "id": "af004f4fe206ec4de3d8",
+      "titulo": "Substituição Tributária e DIFAL - EC 87",
+      "url": "https://sefaz.es.gov.br/Noticias",
+      "fonte": "SEFAZ-ES",
+      "tag": "ICMS/CONFAZ",
+      "detectado_em": "2026-12-21T11:14:35+00:00"
+    },
+    {
+      "id": "a9845171cd5c786570ad",
+      "titulo": "Manual de Escrituração – Complemento e Restituição do ICMS ST",
+      "url": "https://sefaz.es.gov.br/Media/ICMS/Manual%20de%20Escritura%C3%A7%C3%A3o%20-%20Restitui%C3%A7%C3%A3o%20e%20Complementa%C3%A7%C3%A3o%20do%20ICMS%20ST.pdf",
+      "fonte": "SEFAZ-ES",
+      "tag": "ICMS/CONFAZ",
+      "detectado_em": "2026-12-21T11:14:35+00:00"
+    },
+    {
+      "id": "29a91ef0f32979ff2e44",
+      "titulo": "Mercadorias sujeitas a Substituição Tributária no Espírito Santo",
+      "url": "https://sefaz.es.gov.br/mercadorias-sujeitas-a-substituicao-tributaria-no-espirito-santo",
+      "fonte": "SEFAZ-ES",
+      "tag": "ICMS/CONFAZ",
+      "detectado_em": "2026-12-21T11:14:35+00:00"
+    },
+    {
+      "id": "7fb4c89ef43bd945fd45",
+      "titulo": "Informativos da Gerência Tributária",
+      "url": "https://sefaz.es.gov.br/informativos-da-gerencia-tributaria",
+      "fonte": "SEFAZ-ES",
+      "tag": "Geral",
+      "detectado_em": "2026-12-21T11:14:35+00:00"
+    },
+    {
+      "id": "1bf9c4da8df6e94bfc6a",
+      "titulo": "Relatórios de Gestão da Gerência Tributária",
+      "url": "https://sefaz.es.gov.br/relatorios-de-gestao-da-gerencia-tributaria",
+      "fonte": "SEFAZ-ES",
+      "tag": "Geral",
+      "detectado_em": "2026-12-21T11:14:35+00:00"
+    },
+    {
+      "id": "6c0bacda6b0740979b71",
+      "titulo": "Concurso Auditor Fiscal 2021",
+      "url": "https://sefaz.es.gov.br/concurso-auditor-fiscal",
+      "fonte": "SEFAZ-ES",
+      "tag": "Geral",
+      "detectado_em": "2026-12-21T11:14:35+00:00"
+    },
+    {
+      "id": "62c01048e5bb01e28ec8",
+      "titulo": "Programa de Reestruturação e de Ajuste Fiscal – PAF",
+      "url": "https://sefaz.es.gov.br/programa-de-reestruturacao-e-de-ajuste-fiscal-paf",
+      "fonte": "SEFAZ-ES",
+      "tag": "Geral",
+      "detectado_em": "2026-12-21T11:14:35+00:00"
+    },
+    {
+      "id": "12710fa7367629f49a5f",
+      "titulo": "Relatório de Gestão Fiscal – RGF",
+      "url": "https://sefaz.es.gov.br/rgf",
+      "fonte": "SEFAZ-ES",
+      "tag": "Geral",
+      "detectado_em": "2026-12-21T11:14:35+00:00"
+    },
+    {
+      "id": "8b07f156da512a9a81aa",
+      "titulo": "Relatório Anual da Dívida Pública e do Programa de Ajuste Fiscal",
+      "url": "https://sefaz.es.gov.br/relatorio-anual-da-divida-publica-e-do-progarma-de-ajuste-fiscal",
+      "fonte": "SEFAZ-ES",
+      "tag": "Geral",
+      "detectado_em": "2026-12-21T11:14:35+00:00"
+    },
+    {
+      "id": "8759b0c5139afde31502",
+      "titulo": "Sefaz alerta emissores de NF-e e NFC-e para o preenchimento dos campos de IBS e CBS",
+      "url": "https://sefaz.es.gov.br/sefaz-alerta-emissores-de-nf-e-e-nfc-e-para-o-preenchimento-dos-campos-de-ibs-e-cbs",
+      "fonte": "SEFAZ-ES",
+      "tag": "Reforma Tributária",
+      "detectado_em": "2026-12-21T11:14:35+00:00"
+    },
+    {
+      "id": "b45ce94e6404c0d05c00",
+      "titulo": "Governo propõe mudanças nas multas de ICMS e incentivos à regularização tributária",
+      "url": "https://sefaz.es.gov.br/governo-propoe-mudancas-nas-multas-de-icms-e-incentivos-a-regularizacao-tributaria",
+      "fonte": "SEFAZ-ES",
+      "tag": "ICMS/CONFAZ",
+      "detectado_em": "2026-12-21T11:14:35+00:00"
+    },
+    {
+      "id": "d342dbc607ed37bb0c87",
+      "titulo": "Sefaz fiscaliza lojas de bicicletas e motos elétricas em Linhares e Sooretama",
+      "url": "https://sefaz.es.gov.br/sefaz-fiscaliza-lojas-de-bicicletas-e-motos-eletricas-em-linhares-e-sooretama",
+      "fonte": "SEFAZ-ES",
+      "tag": "Geral",
+      "detectado_em": "2026-12-21T11:14:35+00:00"
+    },
     {
       "id": "192ac18bd1331773257d",
       "titulo": "Nota Técnica 2026.013 v.1.00 - Publicada em 18/12/2026",
