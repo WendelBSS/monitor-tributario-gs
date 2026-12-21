@@ -22,5 +22,6 @@ jobs:
           git add dados/noticias.json novidades.html
           if ! git diff --cached --quiet; then
             git commit -m "Atualizar noticias tributarias"
-            git push
+            git pull --rebase --autostash origin main
+            git push origin main
           fi
