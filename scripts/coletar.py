@@ -18,6 +18,12 @@ SOURCES = {
     'SEFAZ-ES': 'https://sefaz.es.gov.br/Noticias'
 }
 
+HEADERS = {
+    'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36',
+    'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
+    'Accept-Language': 'pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7',
+}
+
 def classificar_tag(titulo):
     t = titulo.lower()
     if any(k in t for k in ['ibs', 'cbs', 'reforma', 'lc 214', 'split payment', 'imposto seletivo', 'dere']):
@@ -31,7 +37,7 @@ def classificar_tag(titulo):
     return 'Geral'
 
 def collect(name, url):
-    response = requests.get(url, timeout=35, headers={'User-Agent': 'Mozilla/5.0'}, verify=False)
+    response = requests.get(url, timeout=40, headers=HEADERS, verify=False)
     response.raise_for_status()
     soup = BeautifulSoup(response.content, 'html.parser')
     output = []
@@ -55,19 +61,22 @@ def collect(name, url):
         for a in soup.select('a[href]'):
             title = ' '.join(a.get_text(' ', strip=True).split())
             link = urljoin(url, a['href'])
-            if any(k in title.lower() for k in ['convênio icms', 'convenio icms', 'ajuste sinief', 'ato cotepe', 'protocolo icms']):
-                if len(title) >= 12:
+            href_low = link.lower()
+            t_low = title.lower()
+            if any(k in t_low for k in ['convênio', 'convenio', 'ajuste sinief', 'ato cotepe', 'protocolo']) or \
+               ('/legislacao/convenios/' in href_low or '/legislacao/ajustes/' in href_low):
+                if len(title) >= 8:
                     output.append((title, link))
 
     elif name == 'SEFAZ-RJ':
         for a in soup.select('a[href]'):
             title = ' '.join(a.get_text(' ', strip=True).split())
             link = urljoin(url, a['href'])
-            if len(title) < 25:
+            if len(title) < 20:
                 continue
-            if not any(k in title.lower() for k in ['icms', 'nf-e', 'nfe', 'reforma', 'ibs', 'cbs', 'tribut', 'resolução', 'resolucao', 'decreto', 'portaria', 'sped', 'fiscal', 'st ']):
-                continue
-            output.append((title, link))
+            t_low = title.lower()
+            if any(k in t_low for k in ['icms', 'nf-e', 'nfe', 'reforma', 'ibs', 'cbs', 'tribut', 'resolução', 'resolucao', 'decreto', 'portaria', 'sped', 'fiscal', 'fazenda', 'sefaz', 'nota']):
+                output.append((title, link))
 
     elif name == 'SEFAZ-ES':
         for a in soup.select('a[href]'):
@@ -80,7 +89,7 @@ def collect(name, url):
             output.append((title, link))
 
     if not output:
-        raise ValueError('Nenhuma notícia extraída; conferir estrutura do site')
+        raise ValueError(f'Nenhuma notícia extraída (HTTP {response.status_code}, {len(response.content)} bytes)')
 
     stamp = datetime.now(timezone.utc).isoformat(timespec='seconds')
     seen = set()
