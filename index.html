@@ -3,10 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Boletim Tributário Diário — 18/12/2026</title>
-  <!-- Tailwind CSS -->
+  <title>Boletim Tributário Diário — GS Ferramentas</title>
   <script src="https://cdn.tailwindcss.com"></script>
-  <!-- Google Fonts: Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -27,62 +25,102 @@
     }
   </script>
   <style>
+    :root {
+      --bg-page: #f8fafc;
+      --bg-card: #ffffff;
+      --bg-subtle: #f1f5f9;
+      --border-card: #e2e8f0;
+      --text-primary: #0f172a;
+      --text-secondary: #475569;
+      --text-muted: #64748b;
+      --ring-soft: rgba(15, 23, 42, 0.08);
+    }
+
+    body.dark-mode {
+      --bg-page: #070d19;
+      --bg-card: #111a2e;
+      --bg-subtle: #0c1424;
+      --border-card: #22314f;
+      --text-primary: #f1f5f9;
+      --text-secondary: #cbd5e1;
+      --text-muted: #8fa1bc;
+      --ring-soft: rgba(2, 6, 23, 0.55);
+    }
+
     body {
       font-family: 'Inter', system-ui, sans-serif;
-      background-color: #f8fafc;
-      color: #0f172a;
-      transition: background-color 0.25s ease, color 0.25s ease;
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      transition: background-color 0.2s ease, color 0.2s ease;
     }
-    body.dark-mode {
-      background-color: #0b1120;
-      color: #e2e8f0;
+
+    .surface-card {
+      background-color: var(--bg-card);
+      border-color: var(--border-card);
+      color: var(--text-primary);
     }
-    body.dark-mode .bg-white {
-      background-color: #131c31 !important;
-      border-color: #26334d !important;
-      color: #e2e8f0 !important;
+
+    .surface-subtle {
+      background-color: var(--bg-subtle);
+      border-color: var(--border-card);
     }
-    body.dark-mode .text-slate-900 { color: #f8fafc !important; }
-    body.dark-mode .text-slate-600 { color: #94a3b8 !important; }
-    body.dark-mode .text-slate-500 { color: #7e90a8 !important; }
-    body.dark-mode .bg-slate-50 { background-color: #0f172a !important; border-color: #26334d !important; }
-    body.dark-mode .border-slate-200,
-    body.dark-mode .border-slate-100 { border-color: #26334d !important; }
-    body.dark-mode .bg-slate-100 { background-color: #1e293b !important; color: #e2e8f0 !important; }
-    body.dark-mode tr.summary-row:hover { background-color: rgba(30, 41, 59, 0.7) !important; }
-    body.dark-mode input#searchInput {
-      background-color: #0f172a;
-      border-color: #334155;
-      color: #f1f5f9;
+
+    .text-secondary-theme { color: var(--text-secondary); }
+    .text-muted-theme { color: var(--text-muted); }
+
+    body.dark-mode .notice-amber {
+      background-color: rgba(120, 53, 15, 0.24);
+      border-color: rgba(245, 158, 11, 0.35);
+      color: #fde68a;
     }
+
+    body.dark-mode .notice-red {
+      background-color: rgba(127, 29, 29, 0.28);
+      border-color: rgba(248, 113, 113, 0.35);
+      color: #fecaca;
+    }
+
+    body.dark-mode tr.summary-row:hover {
+      background-color: rgba(30, 41, 59, 0.65);
+    }
+
+    body.dark-mode input,
+    body.dark-mode input::placeholder {
+      color: var(--text-muted);
+    }
+
     .card-hover {
-      transition: transform 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease, border-color 0.2s ease;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
     }
+
     .card-hover:hover {
       transform: translateY(-2px);
-      box-shadow: 0 12px 24px -8px rgba(15, 23, 42, 0.14);
+      box-shadow: 0 14px 28px -10px var(--ring-soft);
     }
+
     .card-reviewed {
-      opacity: 0.72;
       border-color: #10b981 !important;
+      box-shadow: inset 0 0 0 1px rgba(16, 185, 129, 0.28);
     }
+
     @keyframes pulse-dot {
       0%, 100% { opacity: 1; }
-      50% { opacity: 0.45; }
+      50% { opacity: 0.4; }
     }
+
     .pulse-dot {
       animation: pulse-dot 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
     }
   </style>
 </head>
-<body class="min-h-screen bg-slate-50 text-slate-900 antialiased">
+<body class="min-h-screen antialiased">
 
   <!-- Cabeçalho Executivo -->
-  <header class="bg-slate-950 text-white border-b border-slate-800 sticky top-0 z-30 shadow-md">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5">
+  <header class="bg-slate-950/95 backdrop-blur text-white border-b border-slate-800 sticky top-0 z-30 shadow-lg">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 sm:py-5">
       <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
         <div class="flex items-start gap-3.5">
-          <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-blue-500 to-indigo-600 flex items-center justify-center shadow-lg shrink-0">
+          <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-sky-500 via-blue-600 to-indigo-600 flex items-center justify-center shadow-lg shrink-0">
             <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
             </svg>
@@ -90,19 +128,18 @@
           <div>
             <div class="flex flex-wrap items-center gap-2">
               <h1 class="text-xl sm:text-2xl font-extrabold tracking-tight">Boletim Tributário Diário</h1>
-              <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-semibold bg-blue-500/20 text-blue-300 border border-blue-400/30">
-                <span class="w-1.5 h-1.5 rounded-full bg-blue-400 pulse-dot"></span>
-                18/12/2026
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-semibold bg-sky-500/15 text-sky-300 border border-sky-400/30">
+                <span class="w-1.5 h-1.5 rounded-full bg-sky-400 pulse-dot"></span>
+                Base 18/12/2026
               </span>
             </div>
             <p class="text-sm text-slate-400 mt-0.5">
-              Matriz <strong class="text-slate-200">RJ</strong> • Filial <strong class="text-slate-200">ES</strong> • Operações Interestaduais • Ferramentas, Máquinas, Equipamentos e Insumos
+              Matriz <strong class="text-slate-200">RJ</strong> • Filial <strong class="text-slate-200">ES</strong> • Operações Interestaduais • GS Ferramentas Industriais
             </p>
           </div>
         </div>
 
         <div class="flex flex-wrap items-center gap-2">
-          <!-- Alternador de Tema (Claro / Escuro) -->
           <button id="themeToggle" onclick="alternarTema()" title="Alternar modo claro/escuro" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs font-semibold bg-slate-800 hover:bg-slate-700 text-slate-100 border border-slate-700 transition cursor-pointer">
             <span id="themeIcon">🌙</span>
             <span id="themeLabel" class="hidden sm:inline">Escuro</span>
@@ -124,254 +161,210 @@
     </div>
   </header>
 
-  <!-- Conteúdo Principal -->
   <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6">
 
     <!-- Aviso de Escopo -->
-    <div class="flex items-start gap-3 p-4 rounded-xl bg-amber-50 border border-amber-200/80 text-amber-900 text-sm">
-      <svg class="w-5 h-5 text-amber-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+    <div class="notice-amber flex items-start gap-3 p-4 rounded-xl bg-amber-50 border border-amber-200/80 text-amber-900 text-sm">
+      <svg class="w-5 h-5 text-amber-500 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
         <path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
       </svg>
       <div>
-        <span class="font-semibold">Escopo do Monitoramento:</span> Últimas publicações oficiais disponíveis até dezembro/2026. A planilha <code class="px-1.5 py-0.5 rounded bg-amber-100 font-mono text-xs">Base_NCMs_Operacao</code> não foi anexada nesta rodada; portanto, os itens de NCM não possuem cruzamento automático destacado em negrito.
+        <span class="font-semibold">Escopo do Monitoramento:</span> Últimas publicações oficiais disponíveis até dezembro/2026. Confirme sempre vigência, alíquotas e exceções nos atos oficiais (DOU, CONFAZ, SEFAZ-RJ e SEFAZ-ES).
       </div>
     </div>
 
-    <!-- Barra de Controle Interativa: Busca Instantânea & Progresso de Revisão -->
-    <section class="bg-white rounded-2xl p-4 border border-slate-200 shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-4">
+    <!-- Barra de Controle Interativa -->
+    <section class="surface-card rounded-2xl p-4 border shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-4">
       <div class="relative flex-1">
-        <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <svg class="w-4 h-4 text-muted-theme absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 105.1 5.1a7.5 7.5 0 0011.55 11.55z" />
         </svg>
-        <input id="searchInput" type="text" oninput="aplicarFiltros()" placeholder="Buscar por norma, NCM (ex.: 4010.11.00), NT, STF, CBS, RJ/ES..." class="w-full pl-10 pr-9 py-2 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500/40 focus:border-blue-500 transition">
-        <button onclick="limparBusca()" title="Limpar busca" class="absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 text-xs font-bold px-1.5 py-0.5 cursor-pointer">✕</button>
+        <input id="searchInput" type="text" oninput="aplicarFiltros()" placeholder="Buscar por norma, NCM (ex.: 4010.11.00), NT, STF, CBS, RJ/ES..." class="surface-subtle w-full pl-10 pr-9 py-2.5 rounded-xl border text-sm focus:outline-none focus:ring-2 focus:ring-blue-500/40 focus:border-blue-500 transition">
+        <button onclick="limparBusca()" title="Limpar busca" class="absolute right-2.5 top-1/2 -translate-y-1/2 text-muted-theme hover:opacity-80 text-xs font-bold px-1.5 py-0.5 cursor-pointer">✕</button>
       </div>
       <div class="flex items-center gap-3 shrink-0">
         <div class="text-right">
-          <p class="text-[11px] font-semibold uppercase tracking-wider text-slate-500">Progresso de Revisão</p>
-          <p class="text-xs font-bold text-slate-900"><span id="reviewedCount">0</span> / 9 alertas analisados</p>
+          <p class="text-[11px] font-semibold uppercase tracking-wider text-muted-theme">Progresso de Revisão</p>
+          <p class="text-xs font-bold"><span id="reviewedCount">0</span> / 9 alertas analisados</p>
         </div>
-        <div class="w-28 h-2.5 bg-slate-100 rounded-full overflow-hidden border border-slate-200">
-          <div id="progressBar" class="h-full bg-gradient-to-r from-blue-500 to-emerald-500 transition-all duration-300" style="width: 0%"></div>
+        <div class="surface-subtle w-28 h-2.5 rounded-full overflow-hidden border">
+          <div id="progressBar" class="h-full bg-gradient-to-r from-sky-500 to-emerald-500 transition-all duration-300" style="width: 0%"></div>
         </div>
       </div>
     </section>
 
-    <!-- Nova Seção: Pesquisa de Análise de NCM por Descrição do Produto -->
-    <section class="bg-white rounded-2xl p-5 border border-indigo-200/80 shadow-sm space-y-4">
+    <!-- Seção Automática: Feed em Tempo Real -->
+    <section class="surface-card rounded-2xl p-5 border shadow-sm space-y-4">
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-emerald-500/15 text-emerald-500 border border-emerald-500/25 flex items-center justify-center shrink-0">
+            <span id="feedStatusDot" class="w-2.5 h-2.5 rounded-full bg-emerald-500 pulse-dot"></span>
+          </div>
+          <div>
+            <div class="flex flex-wrap items-center gap-2">
+              <h2 class="text-base font-bold">Feed Automático em Tempo Real</h2>
+              <span id="feedFreshnessBadge" class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-500/15 text-emerald-500 border border-emerald-500/25">Sincronizado</span>
+            </div>
+            <p id="autoFeedMeta" class="text-xs text-muted-theme mt-0.5">Carregando últimas coletas de <code class="font-mono">dados/noticias.json</code>...</p>
+          </div>
+        </div>
+        <div class="flex flex-wrap items-center gap-1.5" id="autoFeedFilters">
+          <button type="button" onclick="filtrarFeedAuto('todas')" data-feed-filter="todas" class="feed-filter-btn px-2.5 py-1 rounded-lg text-xs font-semibold bg-blue-600 text-white cursor-pointer">Todas</button>
+          <a href="novidades.html" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-lg text-xs font-semibold bg-emerald-500/15 text-emerald-500 border border-emerald-500/30 hover:bg-emerald-500/25 transition">Abrir novidades.html ↗</a>
+        </div>
+      </div>
+
+      <div id="autoFeedGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+        <p class="text-xs text-muted-theme col-span-full">Consultando fonte automática...</p>
+      </div>
+    </section>
+
+    <!-- Pesquisa de Análise de NCM -->
+    <section class="surface-card rounded-2xl p-5 border shadow-sm space-y-4">
       <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
         <div class="flex items-center gap-2.5">
-          <div class="w-9 h-9 rounded-xl bg-indigo-100 text-indigo-700 flex items-center justify-center shrink-0">
+          <div class="w-9 h-9 rounded-xl bg-indigo-500/15 text-indigo-400 border border-indigo-500/25 flex items-center justify-center shrink-0">
             <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M10.5 18a7.5 7.5 0 100-15 7.5 7.5 0 000 15z" />
             </svg>
           </div>
           <div>
-            <h2 class="text-base font-bold text-slate-900">Análise de NCM por Descrição do Produto</h2>
-            <p class="text-xs text-slate-500">Pesquise ferramentas, máquinas, equipamentos ou insumos técnicos para consultar NCM, enquadramento e alertas do boletim.</p>
+            <h2 class="text-base font-bold">Análise de NCM por Descrição do Produto</h2>
+            <p class="text-xs text-muted-theme">Pesquise ferramentas, máquinas, equipamentos ou insumos técnicos para consultar NCM e alertas.</p>
           </div>
         </div>
-        <span class="inline-flex items-center px-2.5 py-1 rounded-full text-[11px] font-semibold bg-indigo-50 text-indigo-700 border border-indigo-200 w-fit">
+        <span class="inline-flex items-center px-2.5 py-1 rounded-full text-[11px] font-semibold bg-indigo-500/15 text-indigo-400 border border-indigo-500/25 w-fit">
           Base TIPI / Segmento Industrial
         </span>
       </div>
 
       <div class="relative">
-        <svg class="w-4 h-4 text-indigo-500 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <svg class="w-4 h-4 text-indigo-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" d="M7 7h10M7 12h10M7 17h6" />
         </svg>
-        <input id="ncmDescInput" type="text" oninput="buscarNcmPorDescricao()" placeholder="Ex.: correia transportadora, furadeira, torno CNC, válvula, rolamento, disco de corte..." class="w-full pl-10 pr-24 py-2.5 rounded-xl border border-indigo-200 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500/40 focus:border-indigo-500 transition">
-        <button onclick="limparBuscaNcm()" class="absolute right-2.5 top-1/2 -translate-y-1/2 px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-100 hover:bg-slate-200 text-slate-600 transition cursor-pointer">Limpar</button>
+        <input id="ncmDescInput" type="text" oninput="buscarNcmPorDescricao()" placeholder="Ex.: correia transportadora, furadeira, torno CNC, válvula, rolamento, disco de corte..." class="surface-subtle w-full pl-10 pr-24 py-2.5 rounded-xl border text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500/40 focus:border-indigo-500 transition">
+        <button onclick="limparBuscaNcm()" class="surface-card absolute right-2.5 top-1/2 -translate-y-1/2 px-2.5 py-1 rounded-lg text-xs font-semibold border hover:opacity-80 transition cursor-pointer">Limpar</button>
       </div>
 
       <div id="ncmResults" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3"></div>
     </section>
 
-    <!-- Seção Automática: Feed em Tempo Real (dados/noticias.json) -->
-    <section class="bg-white rounded-2xl p-5 border border-emerald-200/80 shadow-sm space-y-4">
-      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-        <div class="flex items-center gap-2.5">
-          <div class="w-9 h-9 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0">
-            <span class="w-2.5 h-2.5 rounded-full bg-emerald-500 pulse-dot"></span>
-          </div>
-          <div>
-            <h2 class="text-base font-bold text-slate-900">Feed Automático em Tempo Real</h2>
-            <p id="autoFeedMeta" class="text-xs text-slate-500">Carregando últimas coletas de <code class="font-mono">dados/noticias.json</code>...</p>
-          </div>
-        </div>
-        <div class="flex flex-wrap items-center gap-1.5">
-          <button type="button" onclick="filtrarFeedAuto('todas')" data-feed-filter="todas" class="feed-filter-btn px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-900 text-white cursor-pointer">Todas</button>
-          <button type="button" onclick="filtrarFeedAuto('Portal NF-e')" data-feed-filter="Portal NF-e" class="feed-filter-btn px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-sky-100 hover:text-sky-800 cursor-pointer">Portal NF-e</button>
-          <button type="button" onclick="filtrarFeedAuto('Receita Federal')" data-feed-filter="Receita Federal" class="feed-filter-btn px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-indigo-100 hover:text-indigo-800 cursor-pointer">Receita Federal</button>
-          <a href="novidades.html" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-lg text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200 hover:bg-emerald-100 transition">Abrir novidades.html ↗</a>
-        </div>
-      </div>
-
-      <div id="autoFeedGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
-        <p class="text-xs text-slate-500 col-span-full">Consultando fonte automática...</p>
-      </div>
-    </section>
-
     <!-- KPIs / Semáforo de Impacto -->
     <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-      <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm flex items-center justify-between">
+      <div onclick="filtrarPorUrgencia('todos')" class="surface-card rounded-2xl p-5 border shadow-sm flex items-center justify-between cursor-pointer hover:border-sky-500/50 transition">
         <div>
-          <p class="text-xs font-semibold uppercase tracking-wider text-slate-500">Total de Alertas</p>
-          <p class="text-3xl font-extrabold text-slate-900 mt-1">9</p>
-          <p class="text-xs text-slate-500 mt-1">3 blocos monitorados</p>
+          <p class="text-xs font-semibold uppercase tracking-wider text-muted-theme">Total de Alertas</p>
+          <p class="text-3xl font-extrabold mt-1">9</p>
+          <p class="text-xs text-muted-theme mt-1">3 blocos monitorados</p>
         </div>
-        <div class="w-12 h-12 rounded-2xl bg-slate-100 flex items-center justify-center">
-          <svg class="w-6 h-6 text-slate-700" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <div class="surface-subtle w-12 h-12 rounded-2xl border flex items-center justify-center">
+          <svg class="w-6 h-6 text-secondary-theme" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2" />
           </svg>
         </div>
       </div>
 
-      <div onclick="filtrarPorUrgencia('acao')" class="bg-white rounded-2xl p-5 border border-red-200 shadow-sm flex items-center justify-between cursor-pointer hover:bg-red-50/40 transition">
+      <div onclick="filtrarPorUrgencia('acao')" class="surface-card rounded-2xl p-5 border border-red-500/35 shadow-sm flex items-center justify-between cursor-pointer hover:border-red-500 transition">
         <div>
-          <p class="text-xs font-bold uppercase tracking-wider text-red-600">Ação Imediata</p>
-          <p class="text-3xl font-extrabold text-red-700 mt-1">2</p>
-          <p class="text-xs text-red-600/80 mt-1">STF (ADIs) e Ato 15/2026</p>
+          <p class="text-xs font-bold uppercase tracking-wider text-red-500">Ação Imediata</p>
+          <p class="text-3xl font-extrabold text-red-500 mt-1">2</p>
+          <p class="text-xs text-muted-theme mt-1">STF (ADIs) e Ato 15/2026</p>
         </div>
-        <div class="w-12 h-12 rounded-2xl bg-red-100 flex items-center justify-center">
-          <span class="w-4 h-4 rounded-full bg-red-600 shadow-sm"></span>
+        <div class="w-12 h-12 rounded-2xl bg-red-500/15 flex items-center justify-center">
+          <span class="w-4 h-4 rounded-full bg-red-500"></span>
         </div>
       </div>
 
-      <div onclick="filtrarPorUrgencia('atencao')" class="bg-white rounded-2xl p-5 border border-amber-200 shadow-sm flex items-center justify-between cursor-pointer hover:bg-amber-50/40 transition">
+      <div onclick="filtrarPorUrgencia('atencao')" class="surface-card rounded-2xl p-5 border border-amber-500/35 shadow-sm flex items-center justify-between cursor-pointer hover:border-amber-500 transition">
         <div>
-          <p class="text-xs font-bold uppercase tracking-wider text-amber-600">Atenção / Análise</p>
-          <p class="text-3xl font-extrabold text-amber-700 mt-1">4</p>
-          <p class="text-xs text-amber-700/80 mt-1">Conv. 52/91, 167/26 e NTs</p>
+          <p class="text-xs font-bold uppercase tracking-wider text-amber-500">Atenção / Análise</p>
+          <p class="text-3xl font-extrabold text-amber-500 mt-1">4</p>
+          <p class="text-xs text-muted-theme mt-1">Conv. 52/91, 167/26 e NTs</p>
         </div>
-        <div class="w-12 h-12 rounded-2xl bg-amber-100 flex items-center justify-center">
-          <span class="w-4 h-4 rounded-full bg-amber-500 shadow-sm"></span>
+        <div class="w-12 h-12 rounded-2xl bg-amber-500/15 flex items-center justify-center">
+          <span class="w-4 h-4 rounded-full bg-amber-500"></span>
         </div>
       </div>
 
-      <div onclick="filtrarPorUrgencia('informativo')" class="bg-white rounded-2xl p-5 border border-emerald-200 shadow-sm flex items-center justify-between cursor-pointer hover:bg-emerald-50/40 transition">
+      <div onclick="filtrarPorUrgencia('informativo')" class="surface-card rounded-2xl p-5 border border-emerald-500/35 shadow-sm flex items-center justify-between cursor-pointer hover:border-emerald-500 transition">
         <div>
-          <p class="text-xs font-bold uppercase tracking-wider text-emerald-600">Informativo</p>
-          <p class="text-3xl font-extrabold text-emerald-700 mt-1">3</p>
-          <p class="text-xs text-emerald-700/80 mt-1">Conv. 169/26, Gecex e NTs</p>
+          <p class="text-xs font-bold uppercase tracking-wider text-emerald-500">Informativo</p>
+          <p class="text-3xl font-extrabold text-emerald-500 mt-1">3</p>
+          <p class="text-xs text-muted-theme mt-1">Conv. 169/26, Gecex e NTs</p>
         </div>
-        <div class="w-12 h-12 rounded-2xl bg-emerald-100 flex items-center justify-center">
-          <span class="w-4 h-4 rounded-full bg-emerald-500 shadow-sm"></span>
+        <div class="w-12 h-12 rounded-2xl bg-emerald-500/15 flex items-center justify-center">
+          <span class="w-4 h-4 rounded-full bg-emerald-500"></span>
         </div>
       </div>
     </section>
 
     <!-- Tabela Resumo Executiva -->
-    <section class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
-      <div class="px-5 py-4 border-b border-slate-200 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+    <section class="surface-card rounded-2xl border shadow-sm overflow-hidden">
+      <div class="px-5 py-4 border-b border-[var(--border-card)] flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
         <div>
-          <h2 class="text-base font-bold text-slate-900">Tabela Resumo de Impacto</h2>
-          <p class="text-xs text-slate-500">Visão consolidada das normas e prazos vigentes</p>
+          <h2 class="text-base font-bold">Tabela Resumo de Impacto</h2>
+          <p class="text-xs text-muted-theme">Visão consolidada das normas e prazos vigentes</p>
         </div>
-        <!-- Filtros rápidos -->
         <div class="flex flex-wrap items-center gap-1.5" id="filterButtons">
-          <button data-filter="todos" onclick="filtrarPorUrgencia('todos')" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-900 text-white transition cursor-pointer">
-            Todos
-          </button>
-          <button data-filter="acao" onclick="filtrarPorUrgencia('acao')" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-red-700 hover:bg-red-100 transition cursor-pointer">
-            🔴 Ação Imediata
-          </button>
-          <button data-filter="atencao" onclick="filtrarPorUrgencia('atencao')" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-amber-700 hover:bg-amber-100 transition cursor-pointer">
-            🟡 Atenção
-          </button>
-          <button data-filter="informativo" onclick="filtrarPorUrgencia('informativo')" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-emerald-700 hover:bg-emerald-100 transition cursor-pointer">
-            🟢 Informativo
-          </button>
+          <button data-filter="todos" onclick="filtrarPorUrgencia('todos')" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-blue-600 text-white transition cursor-pointer">Todos</button>
+          <button data-filter="acao" onclick="filtrarPorUrgencia('acao')" class="filter-btn surface-subtle px-3 py-1.5 rounded-lg text-xs font-semibold text-red-500 border transition cursor-pointer">🔴 Ação Imediata</button>
+          <button data-filter="atencao" onclick="filtrarPorUrgencia('atencao')" class="filter-btn surface-subtle px-3 py-1.5 rounded-lg text-xs font-semibold text-amber-500 border transition cursor-pointer">🟡 Atenção</button>
+          <button data-filter="informativo" onclick="filtrarPorUrgencia('informativo')" class="filter-btn surface-subtle px-3 py-1.5 rounded-lg text-xs font-semibold text-emerald-500 border transition cursor-pointer">🟢 Informativo</button>
         </div>
       </div>
 
       <div class="overflow-x-auto">
         <table class="w-full text-left border-collapse">
           <thead>
-            <tr class="bg-slate-50 text-slate-600 text-xs font-semibold uppercase tracking-wider border-b border-slate-200">
+            <tr class="surface-subtle text-muted-theme text-xs font-semibold uppercase tracking-wider border-b">
               <th class="px-5 py-3">Urgência</th>
               <th class="px-5 py-3">Norma / NT</th>
               <th class="px-5 py-3">Tema</th>
               <th class="px-5 py-3">Prazo / Vigência</th>
             </tr>
           </thead>
-          <tbody class="divide-y divide-slate-100 text-sm">
-            <tr class="summary-row hover:bg-slate-50/80 transition" data-urgency="acao">
-              <td class="px-5 py-3.5 whitespace-nowrap">
-                <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-bold bg-red-100 text-red-800 border border-red-200">
-                  <span class="w-2 h-2 rounded-full bg-red-600"></span>
-                  AÇÃO IMEDIATA
-                </span>
-              </td>
-              <td class="px-5 py-3.5 font-semibold text-slate-900">STF — ADIs 8.053 e 8.071 (CBS/IBS)</td>
-              <td class="px-5 py-3.5 text-slate-600">STF formou maioria para negar adiamento da aplicação da CBS e do IBS em 1º/01/2027.</td>
-              <td class="px-5 py-3.5 whitespace-nowrap font-medium text-red-700">Vigência: 01/01/2027</td>
+          <tbody class="divide-y divide-[var(--border-card)] text-sm">
+            <tr class="summary-row transition" data-urgency="acao">
+              <td class="px-5 py-3.5 whitespace-nowrap"><span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-bold bg-red-500/15 text-red-500 border border-red-500/30"><span class="w-2 h-2 rounded-full bg-red-500"></span>AÇÃO IMEDIATA</span></td>
+              <td class="px-5 py-3.5 font-semibold">STF — ADIs 8.053 e 8.071 (CBS/IBS)</td>
+              <td class="px-5 py-3.5 text-secondary-theme">STF formou maioria para negar adiamento da aplicação da CBS e do IBS em 1º/01/2027.</td>
+              <td class="px-5 py-3.5 whitespace-nowrap font-medium text-red-500">Vigência: 01/01/2027</td>
             </tr>
-            <tr class="summary-row hover:bg-slate-50/80 transition" data-urgency="acao">
-              <td class="px-5 py-3.5 whitespace-nowrap">
-                <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-bold bg-red-100 text-red-800 border border-red-200">
-                  <span class="w-2 h-2 rounded-full bg-red-600"></span>
-                  AÇÃO IMEDIATA
-                </span>
-              </td>
-              <td class="px-5 py-3.5 font-semibold text-slate-900">Ato Conjunto RFB/CGIBS nº 15/2026</td>
-              <td class="px-5 py-3.5 text-slate-600">Prazos escalonados e saldo estimado para IBS e CBS em 2027 (exceto importação)</td>
-              <td class="px-5 py-3.5 whitespace-nowrap font-medium text-slate-800">Apurações de jan a out/2027</td>
+            <tr class="summary-row transition" data-urgency="acao">
+              <td class="px-5 py-3.5 whitespace-nowrap"><span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-bold bg-red-500/15 text-red-500 border border-red-500/30"><span class="w-2 h-2 rounded-full bg-red-500"></span>AÇÃO IMEDIATA</span></td>
+              <td class="px-5 py-3.5 font-semibold">Ato Conjunto RFB/CGIBS nº 15/2026</td>
+              <td class="px-5 py-3.5 text-secondary-theme">Prazos escalonados e saldo estimado para IBS e CBS em 2027 (exceto importação)</td>
+              <td class="px-5 py-3.5 whitespace-nowrap font-medium">Apurações de jan a out/2027</td>
             </tr>
-            <tr class="summary-row hover:bg-slate-50/80 transition" data-urgency="atencao">
-              <td class="px-5 py-3.5 whitespace-nowrap">
-                <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-bold bg-amber-100 text-amber-800 border border-amber-200">
-                  <span class="w-2 h-2 rounded-full bg-amber-500"></span>
-                  ATENÇÃO / ANÁLISE
-                </span>
-              </td>
-              <td class="px-5 py-3.5 font-semibold text-slate-900">Convênio ICMS nº 167/2026</td>
-              <td class="px-5 py-3.5 text-slate-600">Percentual de 20,73% para operações sujeitas à alíquota interestadual de 4% (DOU 18/12/2026).</td>
-              <td class="px-5 py-3.5 whitespace-nowrap font-medium text-amber-700">Efeitos: 01/01/2027</td>
+            <tr class="summary-row transition" data-urgency="atencao">
+              <td class="px-5 py-3.5 whitespace-nowrap"><span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-bold bg-amber-500/15 text-amber-500 border border-amber-500/30"><span class="w-2 h-2 rounded-full bg-amber-500"></span>ATENÇÃO / ANÁLISE</span></td>
+              <td class="px-5 py-3.5 font-semibold">Convênio ICMS nº 167/2026</td>
+              <td class="px-5 py-3.5 text-secondary-theme">Percentual de 20,73% para operações sujeitas à alíquota interestadual de 4% (DOU 18/12/2026).</td>
+              <td class="px-5 py-3.5 whitespace-nowrap font-medium text-amber-500">Efeitos: 01/01/2027</td>
             </tr>
-            <tr class="summary-row hover:bg-slate-50/80 transition" data-urgency="informativo">
-              <td class="px-5 py-3.5 whitespace-nowrap">
-                <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800 border border-emerald-200">
-                  <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
-                  INFORMATIVO
-                </span>
-              </td>
-              <td class="px-5 py-3.5 font-semibold text-slate-900">Convênio ICMS nº 169/2026</td>
-              <td class="px-5 py-3.5 text-slate-600">Transação resolutiva de litígios de ICMS (inclui <strong>Espírito Santo</strong> no rol autorizado).</td>
-              <td class="px-5 py-3.5 whitespace-nowrap font-medium text-slate-800">DOU 18/12/2026</td>
+            <tr class="summary-row transition" data-urgency="informativo">
+              <td class="px-5 py-3.5 whitespace-nowrap"><span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-500/15 text-emerald-500 border border-emerald-500/30"><span class="w-2 h-2 rounded-full bg-emerald-500"></span>INFORMATIVO</span></td>
+              <td class="px-5 py-3.5 font-semibold">Convênio ICMS nº 169/2026</td>
+              <td class="px-5 py-3.5 text-secondary-theme">Transação resolutiva de litígios de ICMS (inclui <strong>Espírito Santo</strong> no rol autorizado).</td>
+              <td class="px-5 py-3.5 whitespace-nowrap font-medium">DOU 18/12/2026</td>
             </tr>
-            <tr class="summary-row hover:bg-slate-50/80 transition" data-urgency="atencao">
-              <td class="px-5 py-3.5 whitespace-nowrap">
-                <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-bold bg-amber-100 text-amber-800 border border-amber-200">
-                  <span class="w-2 h-2 rounded-full bg-amber-500"></span>
-                  ATENÇÃO / ANÁLISE
-                </span>
-              </td>
-              <td class="px-5 py-3.5 font-semibold text-slate-900">NT 2025.002 v.1.61 (NF-e/NFC-e)</td>
-              <td class="px-5 py-3.5 text-slate-600">Adequação de leiaute e validações RTC (IBS/CBS)</td>
-              <td class="px-5 py-3.5 whitespace-nowrap font-medium text-slate-800">Publicada em 09/12/2026</td>
+            <tr class="summary-row transition" data-urgency="atencao">
+              <td class="px-5 py-3.5 whitespace-nowrap"><span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-bold bg-amber-500/15 text-amber-500 border border-amber-500/30"><span class="w-2 h-2 rounded-full bg-amber-500"></span>ATENÇÃO / ANÁLISE</span></td>
+              <td class="px-5 py-3.5 font-semibold">NT 2025.002 v.1.61 (NF-e/NFC-e)</td>
+              <td class="px-5 py-3.5 text-secondary-theme">Adequação de leiaute e validações RTC (IBS/CBS)</td>
+              <td class="px-5 py-3.5 whitespace-nowrap font-medium">Publicada em 09/12/2026</td>
             </tr>
-            <tr class="summary-row hover:bg-slate-50/80 transition" data-urgency="atencao">
-              <td class="px-5 py-3.5 whitespace-nowrap">
-                <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-bold bg-amber-100 text-amber-800 border border-amber-200">
-                  <span class="w-2 h-2 rounded-full bg-amber-500"></span>
-                  ATENÇÃO / ANÁLISE
-                </span>
-              </td>
-              <td class="px-5 py-3.5 font-semibold text-slate-900">NT 2026.010 v.1.10 / NT 2026.011 v.1.00</td>
-              <td class="px-5 py-3.5 text-slate-600">Modelo DANFE (modelo 55) e eventos RTC para NF-e/NFC-e</td>
-              <td class="px-5 py-3.5 whitespace-nowrap font-medium text-slate-800">Publicadas em 07/12/2026</td>
+            <tr class="summary-row transition" data-urgency="atencao">
+              <td class="px-5 py-3.5 whitespace-nowrap"><span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-bold bg-amber-500/15 text-amber-500 border border-amber-500/30"><span class="w-2 h-2 rounded-full bg-amber-500"></span>ATENÇÃO / ANÁLISE</span></td>
+              <td class="px-5 py-3.5 font-semibold">NT 2026.010 v.1.10 / NT 2026.011 v.1.00</td>
+              <td class="px-5 py-3.5 text-secondary-theme">Modelo DANFE (modelo 55) e eventos RTC para NF-e/NFC-e</td>
+              <td class="px-5 py-3.5 whitespace-nowrap font-medium">Publicadas em 07/12/2026</td>
             </tr>
-            <tr class="summary-row hover:bg-slate-50/80 transition" data-urgency="informativo">
-              <td class="px-5 py-3.5 whitespace-nowrap">
-                <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800 border border-emerald-200">
-                  <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
-                  INFORMATIVO
-                </span>
-              </td>
-              <td class="px-5 py-3.5 font-semibold text-slate-900">Resolução Gecex nº 998/2026</td>
-              <td class="px-5 py-3.5 text-slate-600">Inclusão no Anexo IX (LETPI/exceções) com NCMs de referência (4010.11.00, 7005.29.00)</td>
-              <td class="px-5 py-3.5 whitespace-nowrap font-medium text-slate-800">Vigência: 09/12/2026</td>
+            <tr class="summary-row transition" data-urgency="informativo">
+              <td class="px-5 py-3.5 whitespace-nowrap"><span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-500/15 text-emerald-500 border border-emerald-500/30"><span class="w-2 h-2 rounded-full bg-emerald-500"></span>INFORMATIVO</span></td>
+              <td class="px-5 py-3.5 font-semibold">Resolução Gecex nº 998/2026</td>
+              <td class="px-5 py-3.5 text-secondary-theme">Inclusão no Anexo IX (LETPI/exceções) com NCMs de referência (4010.11.00, 7005.29.00)</td>
+              <td class="px-5 py-3.5 whitespace-nowrap font-medium">Vigência: 09/12/2026</td>
             </tr>
           </tbody>
         </table>
@@ -380,336 +373,214 @@
 
     <!-- Grid de Cartões Separados por Tema -->
     <section class="grid grid-cols-1 lg:grid-cols-3 gap-6">
-
-      <!-- BLOCO 1: Mudanças de NCM, TIPI e Convênios ICMS -->
       <div class="flex flex-col space-y-4">
         <div class="flex items-center gap-2.5 px-1">
-          <div class="w-8 h-8 rounded-lg bg-indigo-100 text-indigo-700 flex items-center justify-center font-bold text-sm">1</div>
-          <h3 class="text-base font-bold text-slate-900">NCM, TIPI e Convênios ICMS</h3>
+          <div class="w-8 h-8 rounded-lg bg-indigo-500/15 text-indigo-400 border border-indigo-500/25 flex items-center justify-center font-bold text-sm">1</div>
+          <h3 class="text-base font-bold">NCM, TIPI e Convênios ICMS</h3>
         </div>
 
-        <!-- Card 1.1 -->
-        <article class="news-card card-hover bg-white rounded-2xl p-5 border border-amber-200/80 shadow-sm flex flex-col justify-between" data-urgency="atencao">
+        <article id="card-1-1" class="news-card card-hover surface-card rounded-2xl p-5 border border-amber-500/35 shadow-sm flex flex-col justify-between" data-urgency="atencao">
           <div>
             <div class="flex items-center justify-between gap-2 mb-3">
-              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-bold bg-amber-100 text-amber-800 border border-amber-200">
-                <span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>
-                ATENÇÃO / ANÁLISE
-              </span>
-              <span class="text-xs font-medium text-amber-700">DOU: 18/12/2026</span>
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-bold bg-amber-500/15 text-amber-500 border border-amber-500/30">ATENÇÃO / ANÁLISE</span>
+              <span class="text-xs font-medium text-amber-500">DOU: 18/12/2026</span>
             </div>
-            <h4 class="text-sm font-bold text-slate-900 leading-snug">Convênio ICMS nº 167/2026</h4>
-            <p class="text-sm text-slate-600 mt-2 leading-relaxed">
-              Publicado em <strong>18/12/2026</strong>, fixa o percentual de <strong>20,73%</strong> para operações sujeitas à alíquota interestadual de <strong>4%</strong> (produtos importados/com conteúdo de importação), com efeitos a partir de <strong>01/01/2027</strong>. Validar parametrização nas operações RJ e ES.
-            </p>
+            <h4 class="text-sm font-bold leading-snug">Convênio ICMS nº 167/2026</h4>
+            <p class="text-sm text-secondary-theme mt-2 leading-relaxed">Fixa o percentual de <strong>20,73%</strong> para operações sujeitas à alíquota interestadual de <strong>4%</strong>, com efeitos a partir de <strong>01/01/2027</strong>. Validar parametrização nas operações RJ e ES.</p>
           </div>
-          <div class="mt-4 pt-3 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2 text-xs">
-            <a href="https://www.legisweb.com.br/legislacao/?id=506369" target="_blank" rel="noopener noreferrer" class="font-semibold text-blue-600 hover:text-blue-800 inline-flex items-center gap-1">
-              LegisWeb / DOU
-              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-            </a>
-            <label class="inline-flex items-center gap-1.5 text-slate-500 hover:text-emerald-700 cursor-pointer select-none">
-              <input type="checkbox" onchange="marcarRevisado(this)" class="review-check rounded border-slate-300 text-emerald-600 focus:ring-emerald-500">
-              <span>Revisado</span>
-            </label>
+          <div class="mt-4 pt-3 border-t border-[var(--border-card)] flex items-center justify-between text-xs">
+            <a href="https://www.legisweb.com.br/legislacao/?id=506369" target="_blank" rel="noopener noreferrer" class="font-semibold text-sky-500 hover:underline">LegisWeb / DOU ↗</a>
+            <label class="inline-flex items-center gap-1.5 text-muted-theme cursor-pointer select-none"><input type="checkbox" onchange="marcarRevisado(this)" class="review-check rounded"><span>Revisado</span></label>
           </div>
         </article>
 
-        <!-- Card 1.1b -->
-        <article class="news-card card-hover bg-white rounded-2xl p-5 border border-slate-200 shadow-sm flex flex-col justify-between" data-urgency="informativo">
+        <article id="card-1-2" class="news-card card-hover surface-card rounded-2xl p-5 border shadow-sm flex flex-col justify-between" data-urgency="informativo">
           <div>
             <div class="flex items-center justify-between gap-2 mb-3">
-              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-bold bg-emerald-100 text-emerald-800 border border-emerald-200">
-                <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
-                INFORMATIVO
-              </span>
-              <span class="text-xs font-medium text-slate-500">DOU: 18/12/2026</span>
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-bold bg-emerald-500/15 text-emerald-500 border border-emerald-500/30">INFORMATIVO</span>
+              <span class="text-xs font-medium text-muted-theme">DOU: 18/12/2026</span>
             </div>
-            <h4 class="text-sm font-bold text-slate-900 leading-snug">Convênio ICMS nº 169/2026 (Filial ES)</h4>
-            <p class="text-sm text-slate-600 mt-2 leading-relaxed">
-              Altera o Convênio ICMS nº 44/2026 (transação resolutiva de litígios administrativos de ICMS), mantendo o <strong>Espírito Santo</strong> no rol de Estados autorizados e incluindo Amazonas e Roraima. Vigência após ratificação nacional no DOU.
-            </p>
+            <h4 class="text-sm font-bold leading-snug">Convênio ICMS nº 169/2026 (Filial ES)</h4>
+            <p class="text-sm text-secondary-theme mt-2 leading-relaxed">Altera o Convênio ICMS nº 44/2026 (transação resolutiva de litígios administrativos de ICMS), mantendo o <strong>Espírito Santo</strong> no rol de Estados autorizados.</p>
           </div>
-          <div class="mt-4 pt-3 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2 text-xs">
-            <a href="https://www.legisweb.com.br/legislacao/?id=506385" target="_blank" rel="noopener noreferrer" class="font-semibold text-blue-600 hover:text-blue-800 inline-flex items-center gap-1">
-              LegisWeb / DOU
-              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-            </a>
-            <label class="inline-flex items-center gap-1.5 text-slate-500 hover:text-emerald-700 cursor-pointer select-none">
-              <input type="checkbox" onchange="marcarRevisado(this)" class="review-check rounded border-slate-300 text-emerald-600 focus:ring-emerald-500">
-              <span>Revisado</span>
-            </label>
+          <div class="mt-4 pt-3 border-t border-[var(--border-card)] flex items-center justify-between text-xs">
+            <a href="https://www.legisweb.com.br/legislacao/?id=506385" target="_blank" rel="noopener noreferrer" class="font-semibold text-sky-500 hover:underline">LegisWeb / DOU ↗</a>
+            <label class="inline-flex items-center gap-1.5 text-muted-theme cursor-pointer select-none"><input type="checkbox" onchange="marcarRevisado(this)" class="review-check rounded"><span>Revisado</span></label>
           </div>
         </article>
 
-        <!-- Card 1.2 (Gecex) -->
-        <article class="news-card card-hover bg-white rounded-2xl p-5 border border-slate-200 shadow-sm flex flex-col justify-between" data-urgency="informativo">
+        <article id="card-1-3" class="news-card card-hover surface-card rounded-2xl p-5 border shadow-sm flex flex-col justify-between" data-urgency="informativo">
           <div>
             <div class="flex items-center justify-between gap-2 mb-3">
-              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-bold bg-emerald-100 text-emerald-800 border border-emerald-200">
-                <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
-                INFORMATIVO
-              </span>
-              <span class="text-xs font-medium text-slate-500">09/12/2026</span>
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-bold bg-emerald-500/15 text-emerald-500 border border-emerald-500/30">INFORMATIVO</span>
+              <span class="text-xs font-medium text-muted-theme">09/12/2026</span>
             </div>
-            <h4 class="text-sm font-bold text-slate-900 leading-snug">Resolução Gecex nº 998/2026 (LETPI / NCMs)</h4>
-            <p class="text-sm text-slate-600 mt-2 leading-relaxed">
-              Inclui itens no Anexo IX da Resolução Gecex nº 272/2021 (ex.: NCM <strong>4010.11.00</strong> — correias transportadoras reforçadas com metal — e <strong>7005.29.00</strong>). Avaliar correlação com insumos técnicos da operação.
-            </p>
+            <h4 class="text-sm font-bold leading-snug">Resolução Gecex nº 998/2026 (LETPI / NCMs)</h4>
+            <p class="text-sm text-secondary-theme mt-2 leading-relaxed">Inclui itens no Anexo IX da Resolução Gecex nº 272/2021 (ex.: <strong>4010.11.00</strong> e <strong>7005.29.00</strong>). Avaliar correlação com insumos técnicos.</p>
           </div>
-          <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
-            <a href="https://www.legisweb.com.br/legislacao/?id=505811" target="_blank" rel="noopener noreferrer" class="font-semibold text-blue-600 hover:text-blue-800 inline-flex items-center gap-1">
-              LegisWeb / MDIC
-              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-            </a>
-            <label class="inline-flex items-center gap-1.5 text-slate-500 hover:text-emerald-700 cursor-pointer select-none">
-              <input type="checkbox" onchange="marcarRevisado(this)" class="review-check rounded border-slate-300 text-emerald-600 focus:ring-emerald-500">
-              <span>Revisado</span>
-            </label>
+          <div class="mt-4 pt-3 border-t border-[var(--border-card)] flex items-center justify-between text-xs">
+            <a href="https://www.legisweb.com.br/legislacao/?id=505811" target="_blank" rel="noopener noreferrer" class="font-semibold text-sky-500 hover:underline">LegisWeb / MDIC ↗</a>
+            <label class="inline-flex items-center gap-1.5 text-muted-theme cursor-pointer select-none"><input type="checkbox" onchange="marcarRevisado(this)" class="review-check rounded"><span>Revisado</span></label>
           </div>
         </article>
 
-        <!-- Card 1.2 -->
-        <article class="news-card card-hover bg-white rounded-2xl p-5 border border-amber-200/80 shadow-sm flex flex-col justify-between" data-urgency="atencao">
+        <article id="card-1-4" class="news-card card-hover surface-card rounded-2xl p-5 border border-amber-500/35 shadow-sm flex flex-col justify-between" data-urgency="atencao">
           <div>
             <div class="flex items-center justify-between gap-2 mb-3">
-              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-bold bg-amber-100 text-amber-800 border border-amber-200">
-                <span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>
-                ATENÇÃO / ANÁLISE
-              </span>
-              <span class="text-xs font-medium text-amber-700">Prazo: 31/12/2026</span>
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-bold bg-amber-500/15 text-amber-500 border border-amber-500/30">ATENÇÃO / ANÁLISE</span>
+              <span class="text-xs font-medium text-amber-500">Prazo: 31/12/2026</span>
             </div>
-            <h4 class="text-sm font-bold text-slate-900 leading-snug">Convênio ICMS nº 52/1991 (alt. Conv. 10/2026)</h4>
-            <p class="text-sm text-slate-600 mt-2 leading-relaxed">
-              Sem alteração isolada nas últimas 24h; mantém-se o alerta de fechamento de ciclo em <strong>31/12/2026</strong> para reduções de base de cálculo em máquinas/equipamentos industriais e revisão de estorno/manutenção de créditos entre RJ, ES e demais UFs.
-            </p>
+            <h4 class="text-sm font-bold leading-snug">Convênio ICMS nº 52/1991 (alt. Conv. 10/2026)</h4>
+            <p class="text-sm text-secondary-theme mt-2 leading-relaxed">Fechamento de ciclo em <strong>31/12/2026</strong> para reduções de base em máquinas/equipamentos industriais e revisão de créditos entre RJ e ES.</p>
           </div>
-          <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
-            <a href="https://informaq.abimaq.org.br/prorrogacao-de-beneficio-fiscal-convenio-icms-52-91-exige-atencao-ao-estorno-proporcional-de-creditos/?print=print" target="_blank" rel="noopener noreferrer" class="font-semibold text-blue-600 hover:text-blue-800 inline-flex items-center gap-1">
-              Informe Técnico ABIMAQ
-              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-            </a>
-            <label class="inline-flex items-center gap-1.5 text-slate-500 hover:text-emerald-700 cursor-pointer select-none">
-              <input type="checkbox" onchange="marcarRevisado(this)" class="review-check rounded border-slate-300 text-emerald-600 focus:ring-emerald-500">
-              <span>Revisado</span>
-            </label>
+          <div class="mt-4 pt-3 border-t border-[var(--border-card)] flex items-center justify-between text-xs">
+            <a href="https://informaq.abimaq.org.br/prorrogacao-de-beneficio-fiscal-convenio-icms-52-91-exige-atencao-ao-estorno-proporcional-de-creditos/?print=print" target="_blank" rel="noopener noreferrer" class="font-semibold text-sky-500 hover:underline">Informe ABIMAQ ↗</a>
+            <label class="inline-flex items-center gap-1.5 text-muted-theme cursor-pointer select-none"><input type="checkbox" onchange="marcarRevisado(this)" class="review-check rounded"><span>Revisado</span></label>
           </div>
         </article>
       </div>
 
-      <!-- BLOCO 2: Notas Técnicas (NF-e / CT-e / SPED) -->
       <div class="flex flex-col space-y-4">
         <div class="flex items-center gap-2.5 px-1">
-          <div class="w-8 h-8 rounded-lg bg-sky-100 text-sky-700 flex items-center justify-center font-bold text-sm">2</div>
-          <h3 class="text-base font-bold text-slate-900">Notas Técnicas (NF-e / CT-e / SPED)</h3>
+          <div class="w-8 h-8 rounded-lg bg-sky-500/15 text-sky-400 border border-sky-500/25 flex items-center justify-center font-bold text-sm">2</div>
+          <h3 class="text-base font-bold">Notas Técnicas (NF-e / CT-e / SPED)</h3>
         </div>
 
-        <!-- Card 2.1 -->
-        <article class="news-card card-hover bg-white rounded-2xl p-5 border border-amber-200/80 shadow-sm flex flex-col justify-between" data-urgency="atencao">
+        <article id="card-2-1" class="news-card card-hover surface-card rounded-2xl p-5 border border-amber-500/35 shadow-sm flex flex-col justify-between" data-urgency="atencao">
           <div>
             <div class="flex items-center justify-between gap-2 mb-3">
-              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-bold bg-amber-100 text-amber-800 border border-amber-200">
-                <span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>
-                ATENÇÃO / ANÁLISE
-              </span>
-              <span class="text-xs font-medium text-slate-500">09/12/2026</span>
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-bold bg-amber-500/15 text-amber-500 border border-amber-500/30">ATENÇÃO / ANÁLISE</span>
+              <span class="text-xs font-medium text-muted-theme">09/12/2026</span>
             </div>
-            <h4 class="text-sm font-bold text-slate-900 leading-snug">Nota Técnica 2025.002 v.1.61</h4>
-            <p class="text-sm text-slate-600 mt-2 leading-relaxed">
-              Atualiza leiautes e regras de validação da NF-e/NFC-e para a Reforma Tributária do Consumo (RTC), exigindo alinhamento imediato de ERP e mensageria para emissão nas filiais RJ e ES.
-            </p>
+            <h4 class="text-sm font-bold leading-snug">Nota Técnica 2025.002 v.1.61</h4>
+            <p class="text-sm text-secondary-theme mt-2 leading-relaxed">Atualiza leiautes e regras de validação da NF-e/NFC-e para a RTC, exigindo alinhamento de ERP e mensageria nas filiais RJ e ES.</p>
           </div>
-          <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
-            <a href="https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=" target="_blank" rel="noopener noreferrer" class="font-semibold text-blue-600 hover:text-blue-800 inline-flex items-center gap-1">
-              Portal da NF-e
-              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-            </a>
-            <label class="inline-flex items-center gap-1.5 text-slate-500 hover:text-emerald-700 cursor-pointer select-none">
-              <input type="checkbox" onchange="marcarRevisado(this)" class="review-check rounded border-slate-300 text-emerald-600 focus:ring-emerald-500">
-              <span>Revisado</span>
-            </label>
+          <div class="mt-4 pt-3 border-t border-[var(--border-card)] flex items-center justify-between text-xs">
+            <a href="https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=" target="_blank" rel="noopener noreferrer" class="font-semibold text-sky-500 hover:underline">Portal da NF-e ↗</a>
+            <label class="inline-flex items-center gap-1.5 text-muted-theme cursor-pointer select-none"><input type="checkbox" onchange="marcarRevisado(this)" class="review-check rounded"><span>Revisado</span></label>
           </div>
         </article>
 
-        <!-- Card 2.2 -->
-        <article class="news-card card-hover bg-white rounded-2xl p-5 border border-amber-200/80 shadow-sm flex flex-col justify-between" data-urgency="atencao">
+        <article id="card-2-2" class="news-card card-hover surface-card rounded-2xl p-5 border border-amber-500/35 shadow-sm flex flex-col justify-between" data-urgency="atencao">
           <div>
             <div class="flex items-center justify-between gap-2 mb-3">
-              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-bold bg-amber-100 text-amber-800 border border-amber-200">
-                <span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>
-                ATENÇÃO / ANÁLISE
-              </span>
-              <span class="text-xs font-medium text-slate-500">07/12/2026</span>
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-bold bg-amber-500/15 text-amber-500 border border-amber-500/30">ATENÇÃO / ANÁLISE</span>
+              <span class="text-xs font-medium text-muted-theme">07/12/2026</span>
             </div>
-            <h4 class="text-sm font-bold text-slate-900 leading-snug">NT 2026.010 v.1.10 e NT 2026.011 v.1.00</h4>
-            <p class="text-sm text-slate-600 mt-2 leading-relaxed">
-              Divulgam, respectivamente, o novo modelo do DANFE (modelo 55) adaptado para RTC e as especificações dos eventos RTC de NF-e/NFC-e.
-            </p>
+            <h4 class="text-sm font-bold leading-snug">NT 2026.010 v.1.10 e NT 2026.011 v.1.00</h4>
+            <p class="text-sm text-secondary-theme mt-2 leading-relaxed">Novo modelo do DANFE (modelo 55) adaptado para RTC e especificações dos eventos RTC de NF-e/NFC-e.</p>
           </div>
-          <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
-            <a href="https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=" target="_blank" rel="noopener noreferrer" class="font-semibold text-blue-600 hover:text-blue-800 inline-flex items-center gap-1">
-              Portal da NF-e
-              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-            </a>
-            <label class="inline-flex items-center gap-1.5 text-slate-500 hover:text-emerald-700 cursor-pointer select-none">
-              <input type="checkbox" onchange="marcarRevisado(this)" class="review-check rounded border-slate-300 text-emerald-600 focus:ring-emerald-500">
-              <span>Revisado</span>
-            </label>
+          <div class="mt-4 pt-3 border-t border-[var(--border-card)] flex items-center justify-between text-xs">
+            <a href="https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=" target="_blank" rel="noopener noreferrer" class="font-semibold text-sky-500 hover:underline">Portal da NF-e ↗</a>
+            <label class="inline-flex items-center gap-1.5 text-muted-theme cursor-pointer select-none"><input type="checkbox" onchange="marcarRevisado(this)" class="review-check rounded"><span>Revisado</span></label>
           </div>
         </article>
 
-        <!-- Card 2.3 -->
-        <article class="news-card card-hover bg-white rounded-2xl p-5 border border-slate-200 shadow-sm flex flex-col justify-between" data-urgency="informativo">
+        <article id="card-2-3" class="news-card card-hover surface-card rounded-2xl p-5 border shadow-sm flex flex-col justify-between" data-urgency="informativo">
           <div>
             <div class="flex items-center justify-between gap-2 mb-3">
-              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-bold bg-emerald-100 text-emerald-800 border border-emerald-200">
-                <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
-                INFORMATIVO
-              </span>
-              <span class="text-xs font-medium text-slate-500">02/12/2026</span>
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-bold bg-emerald-500/15 text-emerald-500 border border-emerald-500/30">INFORMATIVO</span>
+              <span class="text-xs font-medium text-muted-theme">02/12/2026</span>
             </div>
-            <h4 class="text-sm font-bold text-slate-900 leading-snug">NTs 2026.008 v1.02, 2026.006 v1.02 e 2026.005 v1.01</h4>
-            <p class="text-sm text-slate-600 mt-2 leading-relaxed">
-              Tratam de valor líquido do produto, vinculação NF-e / <em>split payment</em> e ajustes para Simples Nacional (relevante para conferência de fornecedores e clientes).
-            </p>
+            <h4 class="text-sm font-bold leading-snug">NTs 2026.008 v1.02, 2026.006 v1.02 e 2026.005 v1.01</h4>
+            <p class="text-sm text-secondary-theme mt-2 leading-relaxed">Valor líquido do produto, vinculação NF-e / <em>split payment</em> e ajustes para Simples Nacional.</p>
           </div>
-          <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
-            <a href="https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=" target="_blank" rel="noopener noreferrer" class="font-semibold text-blue-600 hover:text-blue-800 inline-flex items-center gap-1">
-              Portal da NF-e
-              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-            </a>
-            <label class="inline-flex items-center gap-1.5 text-slate-500 hover:text-emerald-700 cursor-pointer select-none">
-              <input type="checkbox" onchange="marcarRevisado(this)" class="review-check rounded border-slate-300 text-emerald-600 focus:ring-emerald-500">
-              <span>Revisado</span>
-            </label>
+          <div class="mt-4 pt-3 border-t border-[var(--border-card)] flex items-center justify-between text-xs">
+            <a href="https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=" target="_blank" rel="noopener noreferrer" class="font-semibold text-sky-500 hover:underline">Portal da NF-e ↗</a>
+            <label class="inline-flex items-center gap-1.5 text-muted-theme cursor-pointer select-none"><input type="checkbox" onchange="marcarRevisado(this)" class="review-check rounded"><span>Revisado</span></label>
           </div>
         </article>
       </div>
 
-      <!-- BLOCO 3: Legislação da Reforma Tributária (IBS / CBS / IS) -->
       <div class="flex flex-col space-y-4">
         <div class="flex items-center gap-2.5 px-1">
-          <div class="w-8 h-8 rounded-lg bg-red-100 text-red-700 flex items-center justify-center font-bold text-sm">3</div>
-          <h3 class="text-base font-bold text-slate-900">Reforma Tributária (IBS / CBS / IS)</h3>
+          <div class="w-8 h-8 rounded-lg bg-red-500/15 text-red-400 border border-red-500/25 flex items-center justify-center font-bold text-sm">3</div>
+          <h3 class="text-base font-bold">Reforma Tributária (IBS / CBS / IS)</h3>
         </div>
 
-        <!-- Card 3.0 - Nova atualização das últimas 24h -->
-        <article class="news-card card-hover bg-white rounded-2xl p-5 border-2 border-red-300 shadow-sm flex flex-col justify-between relative overflow-hidden" data-urgency="acao">
-          <div class="absolute top-0 left-0 right-0 h-1 bg-red-600"></div>
+        <article id="card-3-1" class="news-card card-hover surface-card rounded-2xl p-5 border border-red-500/45 shadow-sm flex flex-col justify-between relative overflow-hidden" data-urgency="acao">
+          <div class="absolute top-0 left-0 right-0 h-1 bg-red-500"></div>
           <div>
             <div class="flex items-center justify-between gap-2 mb-3 mt-1">
-              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-bold bg-red-100 text-red-800 border border-red-200">
-                <span class="w-1.5 h-1.5 rounded-full bg-red-600 pulse-dot"></span>
-                AÇÃO IMEDIATA
-              </span>
-              <span class="text-xs font-medium text-red-700">Atualizado 18/12/2026</span>
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-bold bg-red-500/15 text-red-500 border border-red-500/30">AÇÃO IMEDIATA</span>
+              <span class="text-xs font-medium text-red-500">18/12/2026</span>
             </div>
-            <h4 class="text-base font-bold text-slate-900 leading-snug">STF — ADIs 8.053 e 8.071 (Placar 6 a 0)</h4>
-            <p class="text-sm text-slate-600 mt-2 leading-relaxed">
-              O <strong>STF formou maioria (6 a 0)</strong> para manter o início da cobrança de <strong>CBS e IBS em 1º/01/2027</strong>, acompanhando a liminar do Min. Dias Toffoli. Os demais ministros têm até as <strong>23h59 desta sexta-feira (18/12/2026)</strong> para registrar voto no Plenário Virtual.
-            </p>
+            <h4 class="text-base font-bold leading-snug">STF — ADIs 8.053 e 8.071</h4>
+            <p class="text-sm text-secondary-theme mt-2 leading-relaxed">Maioria formada para manter o início da cobrança de <strong>CBS e IBS em 1º/01/2027</strong>.</p>
           </div>
-          <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
-            <a href="https://www.migalhas.com.br/quentes/470841/stf-forma-maioria-para-manter-cobranca-de-ibs-e-cbs-em-2027" target="_blank" rel="noopener noreferrer" class="font-semibold text-red-700 hover:text-red-900 inline-flex items-center gap-1">
-              Migalhas / STF
-              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-            </a>
-            <label class="inline-flex items-center gap-1.5 text-slate-500 hover:text-emerald-700 cursor-pointer select-none">
-              <input type="checkbox" onchange="marcarRevisado(this)" class="review-check rounded border-slate-300 text-emerald-600 focus:ring-emerald-500">
-              <span>Revisado</span>
-            </label>
+          <div class="mt-4 pt-3 border-t border-[var(--border-card)] flex items-center justify-between text-xs">
+            <a href="https://www.migalhas.com.br/quentes/470841/stf-forma-maioria-para-manter-cobranca-de-ibs-e-cbs-em-2027" target="_blank" rel="noopener noreferrer" class="font-semibold text-red-500 hover:underline">Migalhas / STF ↗</a>
+            <label class="inline-flex items-center gap-1.5 text-muted-theme cursor-pointer select-none"><input type="checkbox" onchange="marcarRevisado(this)" class="review-check rounded"><span>Revisado</span></label>
           </div>
         </article>
 
-        <!-- Card 3.1 -->
-        <article class="news-card card-hover bg-white rounded-2xl p-5 border-2 border-red-200 shadow-sm flex flex-col justify-between relative overflow-hidden" data-urgency="acao">
-          <div class="absolute top-0 left-0 right-0 h-1 bg-red-600"></div>
+        <article id="card-3-2" class="news-card card-hover surface-card rounded-2xl p-5 border border-red-500/45 shadow-sm flex flex-col justify-between relative overflow-hidden" data-urgency="acao">
+          <div class="absolute top-0 left-0 right-0 h-1 bg-red-500"></div>
           <div>
             <div class="flex items-center justify-between gap-2 mb-3 mt-1">
-              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-bold bg-red-100 text-red-800 border border-red-200">
-                <span class="w-1.5 h-1.5 rounded-full bg-red-600 pulse-dot"></span>
-                AÇÃO IMEDIATA
-              </span>
-              <span class="text-xs font-medium text-red-700">Dezembro/2026</span>
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-bold bg-red-500/15 text-red-500 border border-red-500/30">AÇÃO IMEDIATA</span>
+              <span class="text-xs font-medium text-red-500">Dezembro/2026</span>
             </div>
-            <h4 class="text-base font-bold text-slate-900 leading-snug">Ato Conjunto RFB/CGIBS nº 15/2026</h4>
-            <p class="text-sm text-slate-600 mt-2.5 leading-relaxed">
-              Estabelece prazos escalonados para recolhimento de saldo estimado e saldo a recolher de <strong>CBS e IBS</strong> de <strong>janeiro a outubro de 2027</strong>.
-            </p>
-            <div class="mt-3 p-3 rounded-xl bg-red-50 border border-red-100 text-xs text-red-900 space-y-1.5">
-              <p><strong>• IBS Jan–Mar/2027:</strong> Sem saldo estimado exigido; pagamento até o último dia útil de abr/2027.</p>
-              <p><strong>• Exceção crítica:</strong> <u>Não se aplica</u> a IBS/CBS na importação de bens materiais.</p>
-              <p><strong>• Ação:</strong> Segregar fluxo de caixa entre compras internas e importações de máquinas/ferramentas (RJ e ES).</p>
+            <h4 class="text-base font-bold leading-snug">Ato Conjunto RFB/CGIBS nº 15/2026</h4>
+            <p class="text-sm text-secondary-theme mt-2.5 leading-relaxed">Prazos escalonados para recolhimento de saldo estimado e saldo a recolher de <strong>CBS e IBS</strong> de <strong>jan a out/2027</strong>.</p>
+            <div class="notice-red mt-3 p-3 rounded-xl bg-red-50 border border-red-200/80 text-xs text-red-900 space-y-1">
+              <p><strong>• IBS Jan–Mar/2027:</strong> Sem saldo estimado; pagamento até último dia útil de abr/2027.</p>
+              <p><strong>• Exceção:</strong> Não se aplica a IBS/CBS na importação de bens materiais.</p>
             </div>
           </div>
-          <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
-            <a href="https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027" target="_blank" rel="noopener noreferrer" class="font-semibold text-red-700 hover:text-red-900 inline-flex items-center gap-1">
-              Nota Oficial — Receita Federal
-              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-            </a>
-            <label class="inline-flex items-center gap-1.5 text-slate-500 hover:text-emerald-700 cursor-pointer select-none">
-              <input type="checkbox" onchange="marcarRevisado(this)" class="review-check rounded border-slate-300 text-emerald-600 focus:ring-emerald-500">
-              <span>Revisado</span>
-            </label>
+          <div class="mt-4 pt-3 border-t border-[var(--border-card)] flex items-center justify-between text-xs">
+            <a href="https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027" target="_blank" rel="noopener noreferrer" class="font-semibold text-red-500 hover:underline">Receita Federal ↗</a>
+            <label class="inline-flex items-center gap-1.5 text-muted-theme cursor-pointer select-none"><input type="checkbox" onchange="marcarRevisado(this)" class="review-check rounded"><span>Revisado</span></label>
           </div>
         </article>
       </div>
-
     </section>
 
-    <!-- Rodapé -->
-    <footer class="pt-4 pb-8 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500">
+    <footer class="pt-4 pb-8 border-t border-[var(--border-card)] flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-muted-theme">
       <p>Monitor Tributário Executivo • Operação Matriz RJ / Filial ES</p>
-      <p>Gerado em 18/12/2026 • Verifique sempre os atos oficiais no DOU e nos portais fazendários.</p>
+      <p>Verifique sempre os atos oficiais no DOU, CONFAZ e portais fazendários.</p>
     </footer>
-
   </main>
 
-  <!-- Toast de Confirmação -->
   <div id="toast" class="fixed bottom-5 right-5 z-50 hidden items-center gap-2 px-4 py-3 rounded-xl bg-slate-900 text-white text-xs font-semibold shadow-xl border border-slate-700">
-    <svg class="w-4 h-4 text-emerald-400" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-      <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
-    </svg>
-    <span id="toastMsg">Resumo copiado para a área de transferência!</span>
+    <span class="text-emerald-400">✓</span>
+    <span id="toastMsg">Resumo copiado!</span>
   </div>
 
   <script>
+    const STORAGE_THEME = 'gs_monitor_theme';
+    const STORAGE_REVIEWED = 'gs_monitor_reviewed_v1';
     let filtroAtual = 'todos';
+    let noticiasAutoCache = [];
+    let filtroFeedAtual = 'todas';
 
-    /**
-     * Alterna entre modo claro e modo escuro.
-     */
-    function alternarTema() {
-      const dark = document.body.classList.toggle('dark-mode');
+    function aplicarTemaSalvo() {
+      const tema = localStorage.getItem(STORAGE_THEME) || 'dark';
+      const dark = tema === 'dark';
+      document.body.classList.toggle('dark-mode', dark);
       document.getElementById('themeIcon').textContent = dark ? '☀️' : '🌙';
       document.getElementById('themeLabel').textContent = dark ? 'Claro' : 'Escuro';
     }
 
-    /**
-     * Atualiza filtro de urgência e reaplica busca textual.
-     * @param {'todos'|'acao'|'atencao'|'informativo'} nivel
-     */
+    function alternarTema() {
+      const dark = document.body.classList.toggle('dark-mode');
+      localStorage.setItem(STORAGE_THEME, dark ? 'dark' : 'light');
+      document.getElementById('themeIcon').textContent = dark ? '☀️' : '🌙';
+      document.getElementById('themeLabel').textContent = dark ? 'Claro' : 'Escuro';
+    }
+
     function filtrarPorUrgencia(nivel) {
       filtroAtual = nivel;
       document.querySelectorAll('.filter-btn').forEach(btn => {
         const ativo = btn.dataset.filter === nivel;
-        if (ativo) {
-          btn.classList.remove('bg-slate-100', 'text-red-700', 'text-amber-700', 'text-emerald-700');
-          btn.classList.add('bg-slate-900', 'text-white');
-        } else {
-          btn.classList.remove('bg-slate-900', 'text-white');
-          btn.classList.add('bg-slate-100');
-          if (btn.dataset.filter === 'acao') btn.classList.add('text-red-700');
-          if (btn.dataset.filter === 'atencao') btn.classList.add('text-amber-700');
-          if (btn.dataset.filter === 'informativo') btn.classList.add('text-emerald-700');
-        }
+        btn.classList.toggle('bg-blue-600', ativo);
+        btn.classList.toggle('text-white', ativo);
+        btn.classList.toggle('surface-subtle', !ativo);
+        btn.classList.toggle('border', !ativo);
       });
       aplicarFiltros();
     }
 
-    /**
-     * Aplica filtro combinado de urgência + busca instantânea em tabela e cartões.
-     */
     function aplicarFiltros() {
       const termo = (document.getElementById('searchInput')?.value || '').trim().toLowerCase();
 
@@ -722,94 +593,30 @@
       document.querySelectorAll('.news-card').forEach(card => {
         const matchNivel = filtroAtual === 'todos' || card.dataset.urgency === filtroAtual;
         const matchTexto = !termo || card.textContent.toLowerCase().includes(termo);
-        card.classList.toggle('opacity-25', !(matchNivel && matchTexto));
-        card.classList.toggle('scale-[0.98]', !(matchNivel && matchTexto));
+        card.classList.toggle('hidden', !(matchNivel && matchTexto));
       });
     }
 
-    /**
-     * Limpa o campo de busca e reaplica os filtros.
-     */
     function limparBusca() {
       const input = document.getElementById('searchInput');
       if (input) input.value = '';
       aplicarFiltros();
     }
 
-    /**
-     * Base de referência rápida para análise de NCM por descrição do produto
-     * (foco: ferramentas, máquinas, equipamentos industriais e insumos técnicos).
-     */
     const BASE_NCM_ANALISE = [
-      { ncm: '4010.11.00', descricao: 'Correias transportadoras de borracha vulcanizada reforçadas com metal', categoria: 'Insumos Técnicos', keywords: ['correia', 'transportadora', 'esteira', 'borracha', 'transmissao'], alerta: 'Resolução Gecex nº 998/2026 (Anexo IX)', status: 'informativo' },
-      { ncm: '7005.29.00', descricao: 'Vidro flotado e vidro desbastado ou polido em chapas', categoria: 'Insumos Técnicos', keywords: ['vidro', 'chapa', 'visor', 'flotado', 'polido'], alerta: 'Resolução Gecex nº 998/2026 (Anexo IX)', status: 'informativo' },
-      { ncm: '8458.11.99', descricao: 'Tornos horizontais de comando numérico (CNC) para metais', categoria: 'Máquinas Industriais', keywords: ['torno', 'cnc', 'usinagem', 'metal', 'horizontal'], alerta: 'Convênio ICMS 52/91 — revisar crédito até 31/12/2026', status: 'atencao' },
-      { ncm: '8467.21.00', descricao: 'Furadeiras elétricas portáteis de motor incorporado', categoria: 'Ferramentas', keywords: ['furadeira', 'parafusadeira', 'broca', 'eletrica', 'portatil'], alerta: 'Sem alteração na Gecex 998; validar ST RJ/ES', status: 'neutro' },
-      { ncm: '8481.80.99', descricao: 'Válvulas industriais, torneiras e dispositivos semelhantes', categoria: 'Equipamentos Industriais', keywords: ['valvula', 'registro', 'solenoide', 'esfera', 'borboleta', 'hidraulica', 'pneumatica'], alerta: 'Verificar aplicação do Convênio ICMS 52/91', status: 'atencao' },
-      { ncm: '8482.10.10', descricao: 'Rolamentos de esferas para máquinas e equipamentos', categoria: 'Insumos Técnicos', keywords: ['rolamento', 'mancal', 'esfera', 'bucha', 'eixo'], alerta: 'Sem alteração direta nas últimas 24h', status: 'neutro' },
-      { ncm: '6804.22.11', descricao: 'Discos abrasivos de corte e desbaste reforçados com fibra', categoria: 'Ferramentas / Abrasivos', keywords: ['disco', 'corte', 'desbaste', 'abrasivo', 'lixa', 'rebolo'], alerta: 'Conferir alíquota IPI/TIPI e ST interestadual RJ/ES', status: 'neutro' },
-      { ncm: '8414.80.19', descricao: 'Compressores de ar industriais estacionários', categoria: 'Equipamentos Industriais', keywords: ['compressor', 'ar', 'pneumatico', 'pressao', 'estacionario'], alerta: 'Convênio ICMS 52/91 — atenção ao estorno proporcional', status: 'atencao' },
-      { ncm: '8515.39.00', descricao: 'Máquinas e aparelhos para soldadura a arco ou jato de plasma', categoria: 'Máquinas Industriais', keywords: ['solda', 'soldagem', 'mig', 'tig', 'inversora', 'plasma', 'arco'], alerta: 'Convênio ICMS 52/91 — revisão de base de cálculo', status: 'atencao' },
-      { ncm: '8207.50.11', descricao: 'Brocas helicoidais de aço rápido para perfuração de metal', categoria: 'Ferramentas', keywords: ['broca', 'fresa', 'macho', 'ferramenta', 'perfuracao', 'hss'], alerta: 'Sem alteração direta no período', status: 'neutro' },
-      { ncm: '8413.70.90', descricao: 'Bombas centrífugas e motobombas para líquidos', categoria: 'Equipamentos Industriais', keywords: ['bomba', 'centrifuga', 'motobomba', 'hidraulica', 'agua', 'oleo'], alerta: 'Avaliar enquadramento no Convênio ICMS 52/91', status: 'atencao' },
-      { ncm: '8501.52.10', descricao: 'Motores elétricos trifásicos de corrente alternada (750W a 75kW)', categoria: 'Equipamentos Industriais', keywords: ['motor', 'eletrico', 'trifasico', 'inducao', 'weg', 'potencia'], alerta: 'Conferir ST RJ/ES e crédito na entrada', status: 'neutro' },
-      { ncm: '8504.40.90', descricao: 'Inversores de frequência, fontes e conversores estáticos', categoria: 'Automação / Elétrica', keywords: ['inversor', 'frequencia', 'fonte', 'conversor', 'driver', 'automacao'], alerta: 'Sem alteração na Gecex 998; validar NCM na DI/NF-e', status: 'neutro' },
-      { ncm: '8536.50.90', descricao: 'Interruptores, contatores, relés e chaves elétricas (≤ 1.000V)', categoria: 'Automação / Elétrica', keywords: ['contator', 'rele', 'chave', 'disjuntor', 'interruptor', 'painel'], alerta: 'Atenção à ST de material elétrico no RJ e ES', status: 'atencao' },
-      { ncm: '8425.42.00', descricao: 'Macacos e elevadores hidráulicos industriais', categoria: 'Equipamentos Industriais', keywords: ['macaco', 'elevador', 'talha', 'paleteira', 'hidraulico', 'icamento'], alerta: 'Avaliar benefício do Convênio ICMS 52/91', status: 'atencao' },
-      { ncm: '7318.15.00', descricao: 'Parafusos, pinos ou pernos roscados de ferro fundido ou aço', categoria: 'Insumos Técnicos / Fixação', keywords: ['parafuso', 'porca', 'arruela', 'prisioneiro', 'fixacao', 'aco', 'inox'], alerta: 'Sem alteração direta nas últimas 24h', status: 'neutro' },
-      { ncm: '3917.32.90', descricao: 'Tubos e mangueiras plásticas ou de poliuretano/pneumáticas', categoria: 'Insumos Técnicos', keywords: ['mangueira', 'tubo', 'plastico', 'poliuretano', 'pu', 'pneumatico'], alerta: 'Validar diferenciação entre borracha (cap. 40) e plástico (cap. 39)', status: 'neutro' },
-      { ncm: '8479.89.99', descricao: 'Carretel retrátil com mangueira pneumática (conjunto enrolador de ar comprimido)', categoria: 'Equipamentos Industriais', keywords: ['carretel', 'retratil', 'enrolador', 'mangueira', 'pneumatica', 'ar comprimido', 'mangote'], alerta: 'Avaliar Regra Geral de Interpretação (RGI 3b/3c) e eventual enquadramento em 8479.89.99 ou 7326.90.90 conforme estrutura/mola.', status: 'atencao' },
-      { ncm: '8204.11.00', descricao: 'Chaves de porcas manuais de abertura fixa (combinada/boca/estrela)', categoria: 'Ferramentas Manuais', keywords: ['chave', 'boca', 'estrela', 'combinada', 'catraca', 'soquete', 'manual'], alerta: 'Sem alteração direta no período', status: 'neutro' },
-      { ncm: '8203.20.10', descricao: 'Alicates, tenazes, pinças e ferramentas semelhantes', categoria: 'Ferramentas Manuais', keywords: ['alicate', 'corte', 'bico', 'pressao', 'pinca', 'tenaz'], alerta: 'Sem alteração direta no período', status: 'neutro' },
-      { ncm: '9031.80.99', descricao: 'Instrumentos, aparelhos e máquinas de medida ou controle industrial', categoria: 'Metrologia / Controle', keywords: ['sensor', 'paquimetro', 'micrometro', 'medidor', 'manometro', 'termometro', 'calibrador'], alerta: 'Conferir descrição técnica completa para evitar reclassificação', status: 'neutro' }
+      { ncm: '4010.11.00', descricao: 'Correias transportadoras de borracha vulcanizada reforçadas com metal', categoria: 'Insumos Técnicos', keywords: ['correia', 'transportadora', 'esteira', 'borracha'], alerta: 'Resolução Gecex nº 998/2026 (Anexo IX)', status: 'informativo' },
+      { ncm: '7005.29.00', descricao: 'Vidro flotado e vidro desbastado ou polido em chapas', categoria: 'Insumos Técnicos', keywords: ['vidro', 'chapa', 'visor'], alerta: 'Resolução Gecex nº 998/2026 (Anexo IX)', status: 'informativo' },
+      { ncm: '8458.11.99', descricao: 'Tornos horizontais de comando numérico (CNC) para metais', categoria: 'Máquinas Industriais', keywords: ['torno', 'cnc', 'usinagem'], alerta: 'Convênio ICMS 52/91 — revisar crédito até 31/12/2026', status: 'atencao' },
+      { ncm: '8467.21.00', descricao: 'Furadeiras elétricas portáteis de motor incorporado', categoria: 'Ferramentas', keywords: ['furadeira', 'parafusadeira', 'broca'], alerta: 'Validar ST RJ/ES', status: 'neutro' },
+      { ncm: '8481.80.99', descricao: 'Válvulas industriais, torneiras e dispositivos semelhantes', categoria: 'Equipamentos Industriais', keywords: ['valvula', 'registro', 'solenoide'], alerta: 'Verificar aplicação do Convênio ICMS 52/91', status: 'atencao' },
+      { ncm: '8482.10.10', descricao: 'Rolamentos de esferas para máquinas e equipamentos', categoria: 'Insumos Técnicos', keywords: ['rolamento', 'mancal', 'esfera'], alerta: 'Sem alteração direta nas últimas 24h', status: 'neutro' },
+      { ncm: '6804.22.11', descricao: 'Discos abrasivos de corte e desbaste reforçados com fibra', categoria: 'Ferramentas / Abrasivos', keywords: ['disco', 'corte', 'abrasivo', 'lixa'], alerta: 'Conferir alíquota e ST interestadual RJ/ES', status: 'neutro' }
     ];
 
-    /**
-     * Regras genéricas por Capítulo da TIPI/SH para sugerir a NCM mais adequada
-     * mesmo quando a descrição não está exatamente na base rápida.
-     */
-    const REGRAS_CAPITULO_TIPI = [
-      { termos: ['eletr', 'motor', 'cabo', 'fio', 'tomada', 'lampada', 'led', 'bateria', 'sensor', 'transformador', 'painel'], ncm: '8543.70.99', descricao: 'Aparelhos/equipamentos elétricos com função própria (Capítulo 85)', categoria: 'Sugestão Inteligente — Cap. 85', alerta: 'Confirme função principal e tensão na TIPI para fechamento do subitem.', status: 'informativo' },
-      { termos: ['maquina', 'equipamento', 'prensa', 'misturador', 'bomba', 'cilindro', 'pneumat', 'hidraul', 'esteira', 'redutor'], ncm: '8479.89.99', descricao: 'Máquinas e aparelhos mecânicos com função própria (Capítulo 84)', categoria: 'Sugestão Inteligente — Cap. 84', alerta: 'Verifique se há NCM específica no capítulo 84 e impacto do Convênio ICMS 52/91.', status: 'atencao' },
-      { termos: ['ferramenta', 'martelo', 'serra', 'faca', 'lamina', 'esmeril', 'lixa', 'mandril', 'morsa'], ncm: '8205.59.00', descricao: 'Outras ferramentas manuais ou intercambiáveis (Capítulo 82)', categoria: 'Sugestão Inteligente — Cap. 82', alerta: 'Se for motorizada, migrar para 8467 (elétrica/pneumática).', status: 'informativo' },
-      { termos: ['aco', 'ferro', 'flange', 'conexao', 'niple', 'suporte', 'chapa', 'barra', 'perfil', 'abraçadeira', 'abracadeira'], ncm: '7326.90.90', descricao: 'Outras obras de ferro ou aço (Capítulo 73)', categoria: 'Sugestão Inteligente — Cap. 73', alerta: 'Se for peça exclusiva de máquina, pode caber na posição de partes (ex.: 8431/8466).', status: 'neutro' },
-      { termos: ['borracha', 'vedacao', 'anel', 'oring', 'o-ring', 'retentor', 'gaxeta', 'coxim', 'junta'], ncm: '4016.93.00', descricao: 'Juntas, gaxetas e vedantes de borracha vulcanizada (Capítulo 40)', categoria: 'Sugestão Inteligente — Cap. 40', alerta: 'Validar se o material é borracha (4016), silicone ou polímero (3926).', status: 'neutro' },
-      { termos: ['oleo', 'graxa', 'lubrificante', 'fluido', 'desengripante', 'solvente', 'aditivo'], ncm: '2710.19.32', descricao: 'Óleos lubrificantes e preparados minerais/industriais (Capítulo 27)', categoria: 'Sugestão Inteligente — Cap. 27', alerta: 'Atenção à tributação monofásica/ST específica para lubrificantes.', status: 'atencao' },
-      { termos: ['epi', 'luva', 'oculos', 'capacete', 'mascara', 'respirador', 'bota', 'protetor', 'colete'], ncm: '6506.10.00 / 3926.90.90', descricao: 'Equipamentos de Proteção Individual (EPI) — classificar por material', categoria: 'Sugestão Inteligente — EPI', alerta: 'Luvas (4015/6116), Óculos (9004), Capacete (6506), Calçado (6403).', status: 'neutro' },
-      { termos: ['plastico', 'nylon', 'teflon', 'ptfe', 'polietileno', 'pvc', 'resina', 'cola', 'adesivo', 'fita'], ncm: '3926.90.90', descricao: 'Outras obras de plástico e polímeros (Capítulo 39)', categoria: 'Sugestão Inteligente — Cap. 39', alerta: 'Se for adesivo/cola, verificar posição 3506.', status: 'neutro' }
-    ];
-
-    /**
-     * Regras compostas para conjuntos/equipamentos mistos (ex.: carretéis retráteis
-     * com mangueira pneumática ou hidráulica) via RGI 3 / função principal.
-     */
-    const REGRAS_CONJUNTOS_ESPECIAIS = [
-      {
-        termos: ['carretel', 'retratil', 'enrolador'],
-        complementos: ['pneumatic', 'mangueira', 'ar', 'hidraulic', 'oleo', 'agua'],
-        ncm: '8479.89.99',
-        descricao: 'Conjunto enrolador / carretel retrátil com mangueira (função mecânica de recolhimento e distribuição)',
-        categoria: 'Sugestão Composta — RGI 3 / Cap. 84',
-        alerta: 'Para "Carretel Retrátil com Mangueira Pneumática", validar na TIPI/SH entre 8479.89.99 (conjunto mecânico), 7326.90.90 (estrutura metálica predominante) e eventual tributação separada se importado desmontado.',
-        status: 'atencao'
-      }
-    ];
-
-    /**
-     * Normaliza texto removendo acentos para comparação flexível.
-     */
     function normalizarTexto(txt) {
-      return (txt || '')
-        .toLowerCase()
-        .normalize('NFD')
-        .replace(/[\u0300-\u036f]/g, '');
+      return (txt || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
     }
 
-    /**
-     * Filtra e renderiza os cartões de análise de NCM por descrição do produto.
-     * Sempre retorna a NCM mais adequada via busca exata, pontuação de palavras-chave
-     * ou classificação heurística por Capítulo da TIPI/SH.
-     */
     function buscarNcmPorDescricao() {
       const container = document.getElementById('ncmResults');
       if (!container) return;
@@ -817,129 +624,64 @@
       const termo = normalizarTexto(termoOriginal);
 
       if (!termo) {
-        container.innerHTML = '<p class="text-xs text-slate-500 col-span-full">Digite a descrição de <strong>qualquer produto</strong> (ex.: <strong>correia</strong>, <strong>lubrificante industrial</strong>, <strong>sensor óptico</strong>, <strong>anel oring</strong>, <strong>luva nitrílica</strong>) ou um código NCM para obter a classificação mais adequada.</p>';
+        container.innerHTML = '<p class="text-xs text-muted-theme col-span-full">Digite uma descrição ou NCM (ex.: <strong>correia</strong>, <strong>válvula</strong>, <strong>4010.11.00</strong>) para consultar.</p>';
         return;
       }
 
-      const tokens = termo.split(/\s+/).filter(t => t.length >= 2);
+      const resultados = BASE_NCM_ANALISE.filter(item =>
+        normalizarTexto(item.ncm).includes(termo) ||
+        normalizarTexto(item.descricao).includes(termo) ||
+        (item.keywords || []).some(k => normalizarTexto(k).includes(termo))
+      ).slice(0, 6);
 
-      // 1) Pontua itens da base direta
-      const pontuados = BASE_NCM_ANALISE.map(item => {
-        const descNorm = normalizarTexto(item.descricao);
-        const catNorm = normalizarTexto(item.categoria);
-        const ncmNorm = normalizarTexto(item.ncm);
-        let score = 0;
-
-        if (ncmNorm.includes(termo)) score += 10;
-        if (descNorm.includes(termo)) score += 6;
-        tokens.forEach(tok => {
-          if (descNorm.includes(tok)) score += 2;
-          if (catNorm.includes(tok)) score += 1;
-          if (Array.isArray(item.keywords) && item.keywords.some(k => normalizarTexto(k).includes(tok))) score += 3;
-        });
-        return { ...item, score };
-      })
-        .filter(item => item.score > 0)
-        .sort((a, b) => b.score - a.score)
-        .slice(0, 6);
-
-      // 2) Se não houver match direto, aplica regras compostas e motor heurístico por Capítulo TIPI/SH
-      let resultados = pontuados;
-
-      if (resultados.length === 0) {
-        const regraComposta = REGRAS_CONJUNTOS_ESPECIAIS.find(regra =>
-          regra.termos.some(t => termo.includes(t)) &&
-          regra.complementos.some(c => termo.includes(c))
-        );
-
-        if (regraComposta) {
-          resultados = [{ ...regraComposta, sugestao: true }];
-        } else {
-          const regraMatch = REGRAS_CAPITULO_TIPI.find(regra =>
-            regra.termos.some(t => termo.includes(t))
-          );
-
-          if (regraMatch) {
-            resultados = [{ ...regraMatch, sugestao: true }];
-          } else {
-            resultados = [{
-              ncm: '8479.89.99',
-              descricao: `Classificação preliminar para "${termoOriginal}" — validar natureza (máquina/peça/insumo)`,
-              categoria: 'Sugestão Geral — Triagem TIPI',
-              alerta: 'Para confirmar a NCM exata, especifique material predominante, função principal e aplicação na descrição.',
-              status: 'informativo',
-              sugestao: true
-            }];
-          }
-        }
+      if (!resultados.length) {
+        container.innerHTML = `<div class="surface-subtle p-4 rounded-xl border col-span-full text-xs text-secondary-theme">Nenhuma correspondência direta para <strong>${termoOriginal}</strong>. Confirme capítulo TIPI e material predominante.</div>`;
+        return;
       }
 
-      container.innerHTML = resultados.map(item => {
-        const badgeClass = item.status === 'atencao'
-          ? 'bg-amber-100 text-amber-800 border-amber-200'
-          : item.status === 'informativo'
-          ? 'bg-emerald-100 text-emerald-800 border-emerald-200'
-          : 'bg-slate-100 text-slate-700 border-slate-200';
-        const badgeLabel = item.sugestao
-          ? '✨ NCM Sugerida'
-          : item.status === 'atencao'
-          ? '🟡 Atenção'
-          : item.status === 'informativo'
-          ? '🟢 Boletim'
-          : '⚪ Referência';
-
-        return `
-          <div class="p-3.5 rounded-xl bg-slate-50 border ${item.sugestao ? 'border-indigo-300 ring-1 ring-indigo-100' : 'border-slate-200'} flex flex-col justify-between gap-2">
-            <div>
-              <div class="flex items-center justify-between gap-2 mb-1.5">
-                <span class="font-mono text-xs font-bold text-indigo-700 bg-indigo-50 px-2 py-0.5 rounded border border-indigo-200">${item.ncm}</span>
-                <span class="text-[10px] font-bold px-2 py-0.5 rounded-full border ${badgeClass}">${badgeLabel}</span>
-              </div>
-              <p class="text-xs font-semibold text-slate-900 leading-snug">${item.descricao}</p>
-              <p class="text-[11px] text-slate-500 mt-1">${item.categoria}</p>
-            </div>
-            <div class="pt-2 border-t border-slate-200/80 text-[11px] text-slate-600">
-              <strong>Análise:</strong> ${item.alerta}
-            </div>
+      container.innerHTML = resultados.map(item => `
+        <div class="surface-subtle p-3.5 rounded-xl border flex flex-col justify-between gap-2">
+          <div>
+            <span class="font-mono text-xs font-bold text-indigo-400 bg-indigo-500/15 px-2 py-0.5 rounded border border-indigo-500/25">${item.ncm}</span>
+            <p class="text-xs font-semibold mt-2 leading-snug">${item.descricao}</p>
+            <p class="text-[11px] text-muted-theme mt-1">${item.categoria}</p>
           </div>
-        `;
-      }).join('');
+          <div class="pt-2 border-t border-[var(--border-card)] text-[11px] text-secondary-theme">
+            <strong>Análise:</strong> ${item.alerta}
+          </div>
+        </div>
+      `).join('');
     }
 
-    /**
-     * Limpa a barra de análise de NCM por descrição.
-     */
     function limparBuscaNcm() {
       const input = document.getElementById('ncmDescInput');
       if (input) input.value = '';
       buscarNcmPorDescricao();
     }
 
-    // Inicializa a mensagem orientativa da análise de NCM
-    buscarNcmPorDescricao();
+    function montarFiltrosFeedAuto(fontes) {
+      const container = document.getElementById('autoFeedFilters');
+      if (!container) return;
+      const linkNovidades = container.querySelector('a[href="novidades.html"]');
+      const unicas = ['todas', ...new Set(fontes.filter(Boolean))];
 
-    // Estado do feed automático lido de dados/noticias.json
-    let noticiasAutoCache = [];
-    let filtroFeedAtual = 'todas';
+      const botoes = unicas.map(fonte => {
+        const ativo = filtroFeedAtual === fonte;
+        const label = fonte === 'todas' ? 'Todas' : fonte;
+        return `<button type="button" onclick="filtrarFeedAuto('${fonte.replace(/'/g, "\\'")}')" data-feed-filter="${fonte}" class="feed-filter-btn px-2.5 py-1 rounded-lg text-xs font-semibold cursor-pointer ${ativo ? 'bg-blue-600 text-white' : 'surface-subtle text-secondary-theme border hover:opacity-90'}">${label}</button>`;
+      }).join('');
 
-    /**
-     * Filtra o feed automático por fonte (todas, Portal NF-e, Receita Federal).
-     */
+      container.innerHTML = botoes;
+      if (linkNovidades) container.appendChild(linkNovidades);
+    }
+
     function filtrarFeedAuto(fonte) {
       filtroFeedAtual = fonte;
-      document.querySelectorAll('.feed-filter-btn').forEach(btn => {
-        const ativo = btn.dataset.feedFilter === fonte;
-        btn.classList.toggle('bg-slate-900', ativo);
-        btn.classList.toggle('text-white', ativo);
-        btn.classList.toggle('bg-slate-100', !ativo);
-        btn.classList.toggle('text-slate-700', !ativo);
-      });
+      const fontes = noticiasAutoCache.map(n => n.fonte);
+      montarFiltrosFeedAuto(fontes);
       renderizarFeedAuto();
     }
 
-    /**
-     * Renderiza até 9 itens mais recentes do arquivo dados/noticias.json.
-     */
     function renderizarFeedAuto() {
       const grid = document.getElementById('autoFeedGrid');
       if (!grid) return;
@@ -950,41 +692,53 @@
       ).slice(0, 9);
 
       if (!filtradas.length) {
-        grid.innerHTML = '<p class="text-xs text-slate-500 col-span-full">Nenhuma notícia encontrada para esta fonte.</p>';
+        grid.innerHTML = '<p class="text-xs text-muted-theme col-span-full">Nenhuma notícia encontrada para esta fonte.</p>';
         return;
       }
 
       grid.innerHTML = filtradas.map(item => {
-        const isNfe = item.fonte === 'Portal NF-e';
-        const badgeClass = isNfe
-          ? 'bg-sky-100 text-sky-800 border-sky-200'
-          : 'bg-indigo-100 text-indigo-800 border-indigo-200';
-        const dataDetectado = item.detectado_em
-          ? new Date(item.detectado_em).toLocaleDateString('pt-BR')
-          : '';
-
+        const dataDetectado = item.detectado_em ? new Date(item.detectado_em).toLocaleDateString('pt-BR') : '';
         return `
-          <article class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 hover:border-emerald-300 transition flex flex-col justify-between gap-2">
+          <article class="surface-subtle p-3.5 rounded-xl border hover:border-emerald-500/50 transition flex flex-col justify-between gap-2">
             <div>
               <div class="flex items-center justify-between gap-2 mb-1.5">
-                <span class="text-[10px] font-bold px-2 py-0.5 rounded-full border ${badgeClass}">${item.fonte}</span>
-                <span class="text-[10px] text-slate-500">${dataDetectado}</span>
+                <div class="flex flex-wrap items-center gap-1">
+                  <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-sky-500/15 text-sky-400 border border-sky-500/25">${item.fonte}</span>
+                  ${item.tag ? `<span class="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-emerald-500/15 text-emerald-400 border border-emerald-500/25">${item.tag}</span>` : ''}
+                </div>
+                <span class="text-[10px] text-muted-theme">${dataDetectado}</span>
               </div>
-              <h4 class="text-xs font-semibold text-slate-900 leading-snug">${item.titulo}</h4>
+              <h4 class="text-xs font-semibold leading-snug">${item.titulo}</h4>
             </div>
-            <div class="pt-2 border-t border-slate-200/70">
-              <a href="${item.url}" target="_blank" rel="noopener noreferrer" class="text-[11px] font-semibold text-blue-600 hover:text-blue-800 inline-flex items-center gap-1">
-                Abrir fonte oficial ↗
-              </a>
+            <div class="pt-2 border-t border-[var(--border-card)]">
+              <a href="${item.url}" target="_blank" rel="noopener noreferrer" class="text-[11px] font-semibold text-sky-500 hover:underline">Abrir fonte oficial ↗</a>
             </div>
           </article>
         `;
       }).join('');
     }
 
-    /**
-     * Carrega automaticamente dados/noticias.json atualizado pelo GitHub Actions.
-     */
+    function atualizarFrescor(isoDate) {
+      const badge = document.getElementById('feedFreshnessBadge');
+      const dot = document.getElementById('feedStatusDot');
+      if (!badge || !dot || !isoDate) return;
+
+      const horas = (Date.now() - new Date(isoDate).getTime()) / 36e5;
+      if (horas <= 24) {
+        badge.textContent = 'Atualizado hoje';
+        badge.className = 'px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-500/15 text-emerald-500 border border-emerald-500/25';
+        dot.className = 'w-2.5 h-2.5 rounded-full bg-emerald-500 pulse-dot';
+      } else if (horas <= 72) {
+        badge.textContent = `${Math.round(horas)}h atrás`;
+        badge.className = 'px-2 py-0.5 rounded-full text-[11px] font-semibold bg-amber-500/15 text-amber-500 border border-amber-500/25';
+        dot.className = 'w-2.5 h-2.5 rounded-full bg-amber-500';
+      } else {
+        badge.textContent = 'Desatualizado';
+        badge.className = 'px-2 py-0.5 rounded-full text-[11px] font-semibold bg-red-500/15 text-red-500 border border-red-500/25';
+        dot.className = 'w-2.5 h-2.5 rounded-full bg-red-500';
+      }
+    }
+
     async function carregarFeedAutomatico() {
       const meta = document.getElementById('autoFeedMeta');
       const grid = document.getElementById('autoFeedGrid');
@@ -994,71 +748,75 @@
         const data = await resp.json();
 
         noticiasAutoCache = Array.isArray(data.noticias) ? data.noticias : [];
-        const ultima = data.ultima_consulta_utc
-          ? new Date(data.ultima_consulta_utc).toLocaleString('pt-BR')
-          : 'indisponível';
+        const ultima = data.ultima_consulta_utc ? new Date(data.ultima_consulta_utc).toLocaleString('pt-BR') : 'indisponível';
         const falhas = Array.isArray(data.falhas) ? data.falhas.length : 0;
+        const fontesOk = Array.isArray(data.fontes_ok) ? data.fontes_ok : [];
 
         if (meta) {
-          meta.innerHTML = `Última coleta: <strong>${ultima}</strong> • Fontes OK: <strong>${(data.fontes_ok || []).join(', ')}</strong> • Falhas: <strong>${falhas}</strong>`;
+          meta.innerHTML = `Última coleta: <strong>${ultima}</strong> • Fontes OK: <strong>${fontesOk.join(', ') || 'nenhuma'}</strong> • Falhas: <strong>${falhas}</strong>`;
         }
+        atualizarFrescor(data.ultima_consulta_utc);
+        montarFiltrosFeedAuto(fontesOk.length ? fontesOk : noticiasAutoCache.map(n => n.fonte));
         renderizarFeedAuto();
       } catch (err) {
         if (meta) meta.textContent = 'Não foi possível ler dados/noticias.json neste ambiente.';
-        if (grid) {
-          grid.innerHTML = '<p class="text-xs text-slate-500 col-span-full">No GitHub Pages, o feed automático será carregado automaticamente de <code class="font-mono">dados/noticias.json</code>.</p>';
-        }
+        if (grid) grid.innerHTML = '<p class="text-xs text-muted-theme col-span-full">No GitHub Pages, o feed será carregado de <code class="font-mono">dados/noticias.json</code>.</p>';
       }
     }
 
-    carregarFeedAutomatico();
-
-    /**
-     * Marca ou desmarca um alerta como revisado e atualiza a barra de progresso.
-     * @param {HTMLInputElement} checkbox
-     */
-    function marcarRevisado(checkbox) {
-      const card = checkbox.closest('.news-card');
-      if (card) card.classList.toggle('card-reviewed', checkbox.checked);
-      const checks = document.querySelectorAll('.review-check');
-      const total = checks.length;
-      const marcados = document.querySelectorAll('.review-check:checked').length;
+    function atualizarProgresso() {
+      const checks = [...document.querySelectorAll('.review-check')];
+      const marcados = checks.filter(c => c.checked).length;
       document.getElementById('reviewedCount').textContent = marcados;
-      document.getElementById('progressBar').style.width = total > 0 ? `${(marcados / total) * 100}%` : '0%';
+      document.getElementById('progressBar').style.width = checks.length ? `${(marcados / checks.length) * 100}%` : '0%';
     }
 
-    /**
-     * Copia o resumo executivo em texto para a área de transferência.
-     */
-    function copiarResumo() {
+    function marcarRevisado(checkbox) {
+      const card = checkbox.closest('.news-card');
+      if (card) {
+        card.classList.toggle('card-reviewed', checkbox.checked);
+        const salvos = JSON.parse(localStorage.getItem(STORAGE_REVIEWED) || '[]');
+        const atual = new Set(salvos);
+        if (checkbox.checked) atual.add(card.id);
+        else atual.delete(card.id);
+        localStorage.setItem(STORAGE_REVIEWED, JSON.stringify([...atual]));
+      }
+      atualizarProgresso();
+    }
+
+    function restaurarRevisados() {
+      const salvos = new Set(JSON.parse(localStorage.getItem(STORAGE_REVIEWED) || '[]'));
+      document.querySelectorAll('.news-card').forEach(card => {
+        const cb = card.querySelector('.review-check');
+        if (!cb) return;
+        const marcado = salvos.has(card.id);
+        cb.checked = marcado;
+        card.classList.toggle('card-reviewed', marcado);
+      });
+      atualizarProgresso();
+    }
+
+    async function copiarResumo() {
       const texto = [
-        'BOLETIM TRIBUTÁRIO DIÁRIO — 18/12/2026',
-        'Matriz RJ | Filial ES | Operações Interestaduais',
-        '',
-        '🔴 [AÇÃO IMEDIATA] STF ADIs 8.053 e 8.071 — Maioria formada para negar adiamento da CBS e do IBS em 01/01/2027.',
-        '🔴 [AÇÃO IMEDIATA] Ato Conjunto RFB/CGIBS nº 15/2026 — Prazos escalonados IBS/CBS (jan–out/2027), exceto importações.',
-        '🟡 [ATENÇÃO] Convênio ICMS nº 167/2026 (DOU 18/12/2026) — Percentual de 20,73% para alíquota interestadual de 4% (efeitos em 01/01/2027).',
-        '🟡 [ATENÇÃO] Convênio ICMS 52/91 — Fechamento de ciclo em 31/12/2026 e revisão de créditos interestaduais.',
-        '🟡 [ATENÇÃO] NT 2025.002 v.1.61 (09/12/2026) — Adequações de leiaute e validação RTC (NF-e/NFC-e).',
-        '🟡 [ATENÇÃO] NT 2026.010 v.1.10 / NT 2026.011 v.1.00 (07/12/2026) — DANFE mod. 55 e eventos RTC.',
-        '🟢 [INFORMATIVO] Convênio ICMS nº 169/2026 (DOU 18/12/2026) — Transação resolutiva de litígios ICMS (mantém ES autorizado).',
-        '🟢 [INFORMATIVO] Resolução Gecex nº 998/2026 (09/12/2026) — Inclusões Anexo IX (4010.11.00, 7005.29.00).',
-        '🟢 [INFORMATIVO] NTs 2026.008 v1.02, 2026.006 v1.02 e 2026.005 v1.01 (02/12/2026) — Split payment e Simples.'
+        'BOLETIM TRIBUTÁRIO DIÁRIO — Base 18/12/2026',
+        'Matriz RJ | Filial ES | GS Ferramentas Industriais',
+        '🔴 STF ADIs 8.053 e 8.071 — Maioria para manter CBS/IBS em 01/01/2027.',
+        '🔴 Ato Conjunto RFB/CGIBS nº 15/2026 — Prazos escalonados (jan–out/2027).',
+        '🟡 Convênio ICMS nº 167/2026 — 20,73% para alíquota interestadual de 4%.',
+        '🟢 Convênio ICMS nº 169/2026 — Mantém ES autorizado.'
       ].join('\n');
 
-      const textarea = document.createElement('textarea');
-      textarea.value = texto;
-      textarea.style.position = 'fixed';
-      textarea.style.opacity = '0';
-      document.body.appendChild(textarea);
-      textarea.select();
       try {
-        document.execCommand('copy');
+        await navigator.clipboard.writeText(texto);
         mostrarToast('Resumo copiado para a área de transferência!');
-      } catch (err) {
-        mostrarToast('Não foi possível copiar automaticamente.');
-      } finally {
-        document.body.removeChild(textarea);
+      } catch {
+        const ta = document.createElement('textarea');
+        ta.value = texto;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        mostrarToast('Resumo copiado!');
       }
     }
 
@@ -1072,6 +830,11 @@
         toast.classList.remove('flex');
       }, 3000);
     }
+
+    aplicarTemaSalvo();
+    restaurarRevisados();
+    buscarNcmPorDescricao();
+    carregarFeedAutomatico();
   </script>
 </body>
 </html>
