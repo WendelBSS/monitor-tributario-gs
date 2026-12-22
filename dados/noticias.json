@@ -1,12 +1,12 @@
 {
-  "ultima_consulta_utc": "2026-12-22T09:57:45+00:00",
+  "ultima_consulta_utc": "2026-12-22T10:56:12+00:00",
   "fontes_ok": [
     "Receita Federal",
     "Portal NF-e",
     "SEFAZ-ES"
   ],
   "falhas": [
-    "CONFAZ: HTTPSConnectionPool(host='www.confaz.fazenda.gov.br', port=443): Max retries exceeded with url: /legislacao/convenios (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.confaz.fazenda.gov.br', port=443) at 0x7fb1fb2462a0>, 'Connection to www.confaz.fazenda.gov.br timed out. (connect timeout=40)'))",
+    "CONFAZ: HTTPSConnectionPool(host='www.confaz.fazenda.gov.br', port=443): Max retries exceeded with url: /legislacao/convenios (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.confaz.fazenda.gov.br', port=443) at 0x7f2a1f84e180>, 'Connection to www.confaz.fazenda.gov.br timed out. (connect timeout=40)'))",
     "SEFAZ-RJ: Nenhuma notícia extraída (HTTP 200, 34501 bytes)"
   ],
   "noticias": [
