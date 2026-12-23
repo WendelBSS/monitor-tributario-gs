@@ -1,15 +1,31 @@
 {
-  "ultima_consulta_utc": "2026-12-23T22:49:19+00:00",
+  "ultima_consulta_utc": "2026-12-23T23:47:36+00:00",
   "fontes_ok": [
     "Receita Federal",
     "Portal NF-e",
     "SEFAZ-ES"
   ],
   "falhas": [
-    "CONFAZ: HTTPSConnectionPool(host='www.confaz.fazenda.gov.br', port=443): Max retries exceeded with url: /legislacao/convenios (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.confaz.fazenda.gov.br', port=443) at 0x7f52b1c41790>, 'Connection to www.confaz.fazenda.gov.br timed out. (connect timeout=40)'))",
+    "CONFAZ: HTTPSConnectionPool(host='www.confaz.fazenda.gov.br', port=443): Max retries exceeded with url: /legislacao/convenios (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.confaz.fazenda.gov.br', port=443) at 0x7fcbf3f55d90>, 'Connection to www.confaz.fazenda.gov.br timed out. (connect timeout=40)'))",
     "SEFAZ-RJ: Nenhuma notícia extraída (HTTP 200, 34501 bytes)"
   ],
   "noticias": [
+    {
+      "id": "793095c35b7db7850db0",
+      "titulo": "Nota Técnica 2026.007 v1.12 - Publicada em 23/12/2026",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "tag": "NF-e / Doc. Fiscal",
+      "detectado_em": "2026-12-23T23:46:54+00:00"
+    },
+    {
+      "id": "aacf065826bf7eda9d77",
+      "titulo": "Nota Técnica 2026.012 v1.00 - Publicada em 23/12/2026",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "tag": "NF-e / Doc. Fiscal",
+      "detectado_em": "2026-12-23T23:46:54+00:00"
+    },
     {
       "id": "3b7501924572d44b8112",
       "titulo": "Legislação em Destaque (ICMS – IPVA – ITCMD)",
