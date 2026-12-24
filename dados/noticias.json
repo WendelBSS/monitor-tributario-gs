@@ -1,12 +1,12 @@
 {
-  "ultima_consulta_utc": "2026-12-24T15:00:32+00:00",
+  "ultima_consulta_utc": "2026-12-24T15:57:26+00:00",
   "fontes_ok": [
+    "Receita Federal",
+    "Portal NF-e",
     "SEFAZ-ES"
   ],
   "falhas": [
-    "Receita Federal: HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/ultimas-noticias (Caused by NewConnectionError(\"HTTPSConnection(host='www.gov.br', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-    "Portal NF-e: HTTPSConnectionPool(host='www.nfe.fazenda.gov.br', port=443): Max retries exceeded with url: /portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY= (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nfe.fazenda.gov.br', port=443) at 0x7fe0ae356360>, 'Connection to www.nfe.fazenda.gov.br timed out. (connect timeout=40)'))",
-    "CONFAZ: HTTPSConnectionPool(host='www.confaz.fazenda.gov.br', port=443): Max retries exceeded with url: /legislacao/convenios (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.confaz.fazenda.gov.br', port=443) at 0x7fe0ae356c90>, 'Connection to www.confaz.fazenda.gov.br timed out. (connect timeout=40)'))",
+    "CONFAZ: HTTPSConnectionPool(host='www.confaz.fazenda.gov.br', port=443): Max retries exceeded with url: /legislacao/convenios (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.confaz.fazenda.gov.br', port=443) at 0x7f091b55a000>, 'Connection to www.confaz.fazenda.gov.br timed out. (connect timeout=40)'))",
     "SEFAZ-RJ: Nenhuma notícia extraída (HTTP 200, 34501 bytes)"
   ],
   "noticias": [
