@@ -1,15 +1,23 @@
 {
-  "ultima_consulta_utc": "2026-12-24T16:56:57+00:00",
+  "ultima_consulta_utc": "2026-12-24T17:51:41+00:00",
   "fontes_ok": [
     "Receita Federal",
     "Portal NF-e",
     "SEFAZ-ES"
   ],
   "falhas": [
-    "CONFAZ: HTTPSConnectionPool(host='www.confaz.fazenda.gov.br', port=443): Max retries exceeded with url: /legislacao/convenios (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.confaz.fazenda.gov.br', port=443) at 0x7fd19ef5a240>, 'Connection to www.confaz.fazenda.gov.br timed out. (connect timeout=40)'))",
+    "CONFAZ: HTTPSConnectionPool(host='www.confaz.fazenda.gov.br', port=443): Max retries exceeded with url: /legislacao/convenios (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.confaz.fazenda.gov.br', port=443) at 0x7f582c9d5a00>, 'Connection to www.confaz.fazenda.gov.br timed out. (connect timeout=40)'))",
     "SEFAZ-RJ: Nenhuma notícia extraída (HTTP 200, 34501 bytes)"
   ],
   "noticias": [
+    {
+      "id": "1540fcd4010492b01e72",
+      "titulo": "Nota Técnica 2026.011 v1.01 - Publicada em 24/12/2026",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "tag": "NF-e / Doc. Fiscal",
+      "detectado_em": "2026-12-24T17:50:58+00:00"
+    },
     {
       "id": "8f7482d303b0c5e2c28e",
       "titulo": "Nota Técnica 2025.002 v1.62 - Publicada em 24/12/2026",
