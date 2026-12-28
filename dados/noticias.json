@@ -1,15 +1,31 @@
 {
-  "ultima_consulta_utc": "2026-12-28T18:59:58+00:00",
+  "ultima_consulta_utc": "2026-12-28T19:55:19+00:00",
   "fontes_ok": [
     "Receita Federal",
     "Portal NF-e",
     "SEFAZ-ES"
   ],
   "falhas": [
-    "CONFAZ: HTTPSConnectionPool(host='www.confaz.fazenda.gov.br', port=443): Max retries exceeded with url: /legislacao/convenios (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.confaz.fazenda.gov.br', port=443) at 0x7eff7d5d1e80>, 'Connection to www.confaz.fazenda.gov.br timed out. (connect timeout=40)'))",
+    "CONFAZ: HTTPSConnectionPool(host='www.confaz.fazenda.gov.br', port=443): Max retries exceeded with url: /legislacao/convenios (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.confaz.fazenda.gov.br', port=443) at 0x7f4f423d1760>, 'Connection to www.confaz.fazenda.gov.br timed out. (connect timeout=40)'))",
     "SEFAZ-RJ: Nenhuma notícia extraída (HTTP 200, 34501 bytes)"
   ],
   "noticias": [
+    {
+      "id": "9e35cad8de8162e31feb",
+      "titulo": "Simples Nacional: Manual de Transição para o regime ordinário do ICMS",
+      "url": "https://sefaz.es.gov.br/https-sefaz-es-gov-br-media-receita-20estadual-manual-de-procedimentos-aos-excluidos-diagramado-pdf",
+      "fonte": "SEFAZ-ES",
+      "tag": "ICMS/CONFAZ",
+      "detectado_em": "2026-12-28T19:55:19+00:00"
+    },
+    {
+      "id": "7b2af19f5e359531043f",
+      "titulo": "Simples Nacional: Manual de Transição para o regime ordinário do ICMS",
+      "url": "https://sefaz.es.gov.br/Noticias",
+      "fonte": "SEFAZ-ES",
+      "tag": "ICMS/CONFAZ",
+      "detectado_em": "2026-12-28T19:55:19+00:00"
+    },
     {
       "id": "1540fcd4010492b01e72",
       "titulo": "Nota Técnica 2026.011 v1.01 - Publicada em 24/12/2026",
