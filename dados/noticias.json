@@ -1,15 +1,31 @@
 {
-  "ultima_consulta_utc": "2026-12-28T19:55:19+00:00",
+  "ultima_consulta_utc": "2026-12-28T20:51:44+00:00",
   "fontes_ok": [
     "Receita Federal",
     "Portal NF-e",
     "SEFAZ-ES"
   ],
   "falhas": [
-    "CONFAZ: HTTPSConnectionPool(host='www.confaz.fazenda.gov.br', port=443): Max retries exceeded with url: /legislacao/convenios (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.confaz.fazenda.gov.br', port=443) at 0x7f4f423d1760>, 'Connection to www.confaz.fazenda.gov.br timed out. (connect timeout=40)'))",
+    "CONFAZ: HTTPSConnectionPool(host='www.confaz.fazenda.gov.br', port=443): Max retries exceeded with url: /legislacao/convenios (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.confaz.fazenda.gov.br', port=443) at 0x7f280075a000>, 'Connection to www.confaz.fazenda.gov.br timed out. (connect timeout=40)'))",
     "SEFAZ-RJ: Nenhuma notícia extraída (HTTP 200, 34501 bytes)"
   ],
   "noticias": [
+    {
+      "id": "8d654c3f350792ece1d4",
+      "titulo": "Nota Técnica 2026.007 v.1.12 - Publicada em 23/12/2026",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "tag": "NF-e / Doc. Fiscal",
+      "detectado_em": "2026-12-28T20:51:00+00:00"
+    },
+    {
+      "id": "2a5f616110817e97511d",
+      "titulo": "Nota Técnica 2026.012 v.1.00 - Publicada em 23/12/2026",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+      "fonte": "Portal NF-e",
+      "tag": "NF-e / Doc. Fiscal",
+      "detectado_em": "2026-12-28T20:51:00+00:00"
+    },
     {
       "id": "9e35cad8de8162e31feb",
       "titulo": "Simples Nacional: Manual de Transição para o regime ordinário do ICMS",
