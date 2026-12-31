@@ -1,15 +1,23 @@
 {
-  "ultima_consulta_utc": "2026-12-31T13:04:14+00:00",
+  "ultima_consulta_utc": "2026-12-31T14:07:27+00:00",
   "fontes_ok": [
     "Receita Federal",
     "Portal NF-e",
     "SEFAZ-ES"
   ],
   "falhas": [
-    "CONFAZ: HTTPSConnectionPool(host='www.confaz.fazenda.gov.br', port=443): Max retries exceeded with url: /legislacao/convenios (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.confaz.fazenda.gov.br', port=443) at 0x7f4f99559850>, 'Connection to www.confaz.fazenda.gov.br timed out. (connect timeout=40)'))",
+    "CONFAZ: HTTPSConnectionPool(host='www.confaz.fazenda.gov.br', port=443): Max retries exceeded with url: /legislacao/convenios (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.confaz.fazenda.gov.br', port=443) at 0x7fe8d3355340>, 'Connection to www.confaz.fazenda.gov.br timed out. (connect timeout=40)'))",
     "SEFAZ-RJ: Nenhuma notícia extraída (HTTP 200, 34501 bytes)"
   ],
   "noticias": [
+    {
+      "id": "858e9b36903cc19d201e",
+      "titulo": "Receita Federal divulga novo Perguntas e Respostas sobre a transição da Reforma Tributária",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-novo-perguntas-e-respostas-sobre-a-reforma-tributaria",
+      "fonte": "Receita Federal",
+      "tag": "Reforma Tributária",
+      "detectado_em": "2026-12-31T14:06:42+00:00"
+    },
     {
       "id": "bd4afb7bb9bcfb9a7491",
       "titulo": "Receita Federal divulga novo Perguntas e Respostas sobre a Reforma Tributária",
